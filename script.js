@@ -28,18 +28,12 @@
     reveals.forEach(el => io.observe(el));
   } else reveals.forEach(el => el.classList.add('in'));
 
-  // Videos: lazy-load sources, play only while on screen
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const vids = document.querySelectorAll('video[data-src]');
-  const load = v => { if (!v.src) { v.src = v.dataset.src; v.load(); } };
-  if ('IntersectionObserver' in window) {
-    const vo = new IntersectionObserver(entries => entries.forEach(e => {
-      const v = e.target;
-      if (e.isIntersecting) { load(v); if (!reduce) v.play().catch(() => {}); }
-      else if (v.src) v.pause();
-    }), { rootMargin: '200px 0px' });
-    vids.forEach(v => vo.observe(v));
-  } else vids.forEach(v => { load(v); });
+  // Videos: every video autoplays (muted + inline so phones allow it), and restarts if the browser pauses it
+  const vids = [...document.querySelectorAll('video')];
+  const kick = v => { v.muted = true; v.playsInline = true; const p = v.play(); if (p) p.catch(() => {}); };
+  vids.forEach(v => { kick(v); v.addEventListener('canplay', () => kick(v), { once: true }); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) vids.forEach(kick); });
+  ['touchstart', 'click', 'scroll'].forEach(ev => window.addEventListener(ev, () => vids.forEach(v => { if (v.paused) kick(v); }), { once: true, passive: true }));
 
   // Phone carousel dots (mobile)
   document.querySelectorAll('.phones').forEach(track => {
