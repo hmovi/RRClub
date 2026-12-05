@@ -331,6 +331,7 @@ a.chip:hover{background:rgba(255,255,255,.28)}
   .nav-links.open{transform:none;opacity:1;visibility:visible}
   .nav-links a{padding:.85rem 1rem;font-size:1.1rem}
   .site-header.on-dark:not(.scrolled) .nav-links a{color:var(--ink)}
+  .site-header.on-dark:not(.scrolled) .nav-links a[aria-current="page"]{background:var(--mist);color:var(--ink)}
   .site-header.on-dark:not(.scrolled) .nav-links .btn{background:var(--ink);color:var(--paper)}
   .nav-links .btn{margin:.5rem 0 0}
   .site-header.menu-open{background:var(--paper);color:var(--ink)}
