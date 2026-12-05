@@ -376,3 +376,7 @@ a.chip:hover{background:rgba(255,255,255,.28)}
   .scroll-cue{display:none}
 }
 .section .social a,.section-tight .social a{background:var(--ink);color:var(--paper)}
+
+/* Never show the browser's own play button over background videos */
+video::-webkit-media-controls,video::-webkit-media-controls-start-playback-button,video::-webkit-media-controls-overlay-play-button,video::-webkit-media-controls-panel{display:none!important;-webkit-appearance:none;opacity:0}
+video{pointer-events:none}

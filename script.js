@@ -28,12 +28,30 @@
     reveals.forEach(el => io.observe(el));
   } else reveals.forEach(el => el.classList.add('in'));
 
-  // Videos: every video autoplays (muted + inline so phones allow it), and restarts if the browser pauses it
+  // Videos: every video autoplays (muted + inline). If the browser or phone blocks it
+  // (iPhone Low Power Mode, Safari autoplay settings, data saver), the first tap, click,
+  // scroll or key press anywhere on the page starts all of them.
   const vids = [...document.querySelectorAll('video')];
-  const kick = v => { v.muted = true; v.playsInline = true; const p = v.play(); if (p) p.catch(() => {}); };
-  vids.forEach(v => { kick(v); v.addEventListener('canplay', () => kick(v), { once: true }); });
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) vids.forEach(kick); });
-  ['touchstart', 'click', 'scroll'].forEach(ev => window.addEventListener(ev, () => vids.forEach(v => { if (v.paused) kick(v); }), { once: true, passive: true }));
+  const kick = v => {
+    v.muted = true; v.defaultMuted = true; v.playsInline = true;
+    v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('webkit-playsinline', '');
+    if (!v.paused) return;
+    const p = v.play(); if (p) p.catch(() => {});
+  };
+  const kickAll = () => vids.forEach(kick);
+  vids.forEach(v => {
+    v.controls = false;
+    ['loadedmetadata', 'canplay', 'pause', 'suspend'].forEach(ev => v.addEventListener(ev, () => { if (!document.hidden) kick(v); }));
+  });
+  kickAll();
+  window.addEventListener('load', kickAll);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) kickAll(); });
+  const gesture = () => { kickAll(); if (vids.every(v => !v.paused)) ['pointerup', 'touchend', 'click', 'keydown', 'scroll', 'wheel'].forEach(ev => window.removeEventListener(ev, gesture)); };
+  ['pointerup', 'touchend', 'click', 'keydown', 'scroll', 'wheel'].forEach(ev => window.addEventListener(ev, gesture, { passive: true }));
+  if ('IntersectionObserver' in window) {
+    const vo = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) kick(e.target); }));
+    vids.forEach(v => vo.observe(v));
+  }
 
   // Phone carousel dots (mobile)
   document.querySelectorAll('.phones').forEach(track => {
