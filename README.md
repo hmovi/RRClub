@@ -37,4 +37,5 @@ Vercel Web Analytics and Speed Insights scripts are included — turn them on in
 
 ## Before launch
 - Add Instagram / TikTok / YouTube links to the footer and contact page.
-- If a custom domain is added, replace `https://rrclub.vercel.app` in canonical tags, `sitemap.xml` and `robots.txt`.
+- Canonical tags, `sitemap.xml` and `robots.txt` use `https://www.restlessreckless.com`.
+- Google Tag Manager container `GTM-WR6L3QTS` is in the `<head>` and `<body>` of every page.
