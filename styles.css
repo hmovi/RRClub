@@ -603,3 +603,8 @@ video{pointer-events:none}
 .post figcaption{padding:.5rem .7rem .65rem;font-size:.78rem;color:rgba(31,31,31,.8);line-height:1.3}
 @keyframes feed{to{transform:translateY(-50%)}}
 @media (prefers-reduced-motion:reduce){.feed{overflow-y:auto}}
+.bg-ink .ticks b{color:var(--mist);font-weight:600}
+.price-eg{margin-top:1.6rem;padding:1.2rem 1.4rem;border-radius:20px;background:rgba(255,255,255,.07)}
+.price-eg .eyebrow{margin-bottom:.4rem}
+.price-eg p{font-size:1.02rem;opacity:.9}
+.price-eg b{color:var(--mist)}
