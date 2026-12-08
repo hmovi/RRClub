@@ -18,7 +18,7 @@ export default async function handler(req, res) {
   const from = process.env.CONTACT_FROM || 'R&R Adventure Club <onboarding@resend.dev>';
   if (!key || !to) return res.status(503).json({ error: 'Form not configured yet' });
 
-  const fields = ['name', 'email', 'topic', 'destination', 'message', 'page'];
+  const fields = ['name', 'email', 'topic', 'destination', 'group', 'dates', 'region', 'activities', 'level', 'message', 'page'];
   const rows = fields.filter(f => body[f]).map(f => `<tr><td style="padding:4px 12px 4px 0;color:#8a6a50"><b>${f}</b></td><td>${esc(body[f]).replace(/\n/g, '<br>')}</td></tr>`).join('');
   const subject = `[R&R Club] ${body.topic || 'Enquiry'}${body.destination ? ' – ' + body.destination : ''} from ${body.name || email}`;
 

@@ -1,15 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rrclub.vercel.app/</loc></url>
-  <url><loc>https://rrclub.vercel.app/who-we-are</loc></url>
-  <url><loc>https://rrclub.vercel.app/what-to-expect</loc></url>
-  <url><loc>https://rrclub.vercel.app/adventures</loc></url>
-  <url><loc>https://rrclub.vercel.app/adventures/canada</loc></url>
-  <url><loc>https://rrclub.vercel.app/adventures/hokkaido</loc></url>
-  <url><loc>https://rrclub.vercel.app/adventures/hakuba</loc></url>
-  <url><loc>https://rrclub.vercel.app/adventures/france</loc></url>
-  <url><loc>https://rrclub.vercel.app/adventures/austria</loc></url>
-  <url><loc>https://rrclub.vercel.app/adventures/switzerland</loc></url>
-  <url><loc>https://rrclub.vercel.app/symphony57</loc></url>
-  <url><loc>https://rrclub.vercel.app/contact</loc></url>
+  <url><loc>https://rrclub.vercel.app/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
+  <url><loc>https://rrclub.vercel.app/who-we-are</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rrclub.vercel.app/what-to-expect</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rrclub.vercel.app/adventures</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://rrclub.vercel.app/adventures/canada</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rrclub.vercel.app/adventures/hokkaido</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rrclub.vercel.app/adventures/hakuba</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rrclub.vercel.app/adventures/france</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rrclub.vercel.app/adventures/austria</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rrclub.vercel.app/adventures/switzerland</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rrclub.vercel.app/adventures/sri-lanka-surf-2028</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://rrclub.vercel.app/custom-adventures</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://rrclub.vercel.app/contact</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rrclub.vercel.app/symphony57</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 </urlset>

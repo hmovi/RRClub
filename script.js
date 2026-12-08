@@ -33,6 +33,7 @@
   // scroll or key press anywhere on the page starts all of them.
   const vids = [...document.querySelectorAll('video')];
   const kick = v => {
+    if (v.dataset.vis === '0') return;
     v.muted = true; v.defaultMuted = true; v.playsInline = true;
     v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('webkit-playsinline', '');
     if (!v.paused) return;
@@ -49,7 +50,12 @@
   const gesture = () => { kickAll(); if (vids.every(v => !v.paused)) ['pointerup', 'touchend', 'click', 'keydown', 'scroll', 'wheel'].forEach(ev => window.removeEventListener(ev, gesture)); };
   ['pointerup', 'touchend', 'click', 'keydown', 'scroll', 'wheel'].forEach(ev => window.addEventListener(ev, gesture, { passive: true }));
   if ('IntersectionObserver' in window) {
-    const vo = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) kick(e.target); }));
+    // Play videos while on screen, pause them when off screen (saves battery and data).
+    const vo = new IntersectionObserver(es => es.forEach(e => {
+      const v = e.target;
+      v.dataset.vis = e.isIntersecting ? '1' : '0';
+      if (e.isIntersecting) kick(v); else if (!v.paused) v.pause();
+    }), { rootMargin: '200px 0px' });
     vids.forEach(v => vo.observe(v));
   }
 
@@ -72,13 +78,15 @@
     const status = form.querySelector('.form-status');
     form.addEventListener('submit', async ev => {
       ev.preventDefault();
-      const data = Object.fromEntries(new FormData(form).entries());
+      const fd = new FormData(form);
+      const data = {};
+      for (const k of new Set(fd.keys())) data[k] = fd.getAll(k).join(', ');
       if (data.company) return; // honeypot
       const submit = form.querySelector('[type=submit]');
       submit.disabled = true;
       status.className = 'form-status'; status.textContent = 'Sending…';
       try {
-        const res = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...data, page: location.pathname }) });
+        const res = await fetch(form.dataset.endpoint || '/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...data, page: location.pathname }) });
         if (!res.ok) throw new Error('send failed');
         form.reset();
         status.classList.add('ok');
@@ -90,6 +98,59 @@
       } finally { submit.disabled = false; }
     });
   });
+
+
+  // 27/28 Adventures dropdown
+  document.querySelectorAll('.dd').forEach(dd => {
+    const b = dd.querySelector('.dd-btn');
+    const set = open => { dd.classList.toggle('open', open); b.setAttribute('aria-expanded', open); };
+    b.addEventListener('click', e => { e.stopPropagation(); set(!dd.classList.contains('open')); });
+    document.addEventListener('click', e => { if (!dd.contains(e.target)) set(false); });
+    dd.addEventListener('keydown', e => { if (e.key === 'Escape') { set(false); b.focus(); } });
+  });
+
+  // Camera-roll slideshow: rotates by itself, pauses on hover/focus or when off screen.
+  document.querySelectorAll('[data-slides]').forEach(box => {
+    const slides = [...box.querySelectorAll('.slide')];
+    if (slides.length < 2) return;
+    const cap = box.querySelector('.slide-cap');
+    const bar = box.querySelector('.slide-progress i');
+    const ms = +box.dataset.interval || 3200;
+    if (bar) bar.style.setProperty('--dur', ms + 'ms');
+    let i = 0, timer = null, hover = false, seen = false;
+    const preload = n => { const img = slides[n % slides.length].querySelector('img'); if (img) img.loading = 'eager'; };
+    const show = n => {
+      slides[i].classList.remove('on');
+      i = (n + slides.length) % slides.length;
+      slides[i].classList.add('on');
+      if (cap) cap.textContent = slides[i].dataset.cap || '';
+      preload(i + 1);
+      if (bar) { bar.classList.remove('run'); void bar.offsetWidth; if (timer) bar.classList.add('run'); }
+    };
+    const stop = () => { clearInterval(timer); timer = null; if (bar) bar.classList.remove('run'); };
+    const start = () => { if (timer || hover || !seen || document.hidden) return; timer = setInterval(() => show(i + 1), ms); if (bar) { bar.classList.remove('run'); void bar.offsetWidth; bar.classList.add('run'); } };
+    if (cap) cap.textContent = slides[0].dataset.cap || '';
+    box.querySelector('[data-next]')?.addEventListener('click', () => { stop(); show(i + 1); start(); });
+    box.querySelector('[data-prev]')?.addEventListener('click', () => { stop(); show(i - 1); start(); });
+    box.addEventListener('pointerenter', () => { hover = true; stop(); });
+    box.addEventListener('pointerleave', () => { hover = false; start(); });
+    let x0 = null;
+    box.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+    box.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) { stop(); show(i + (dx < 0 ? 1 : -1)); start(); } x0 = null; }, { passive: true });
+    document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(es => es.forEach(e => { seen = e.isIntersecting; if (seen) { preload(1); preload(2); start(); } else stop(); }), { threshold: .25 }).observe(box);
+    } else { seen = true; start(); }
+  });
+
+  // Contact page: pre-select the topic from ?topic= or from "Use the form" buttons.
+  const topicSel = document.getElementById('f-topic');
+  if (topicSel) {
+    const q = new URLSearchParams(location.search).get('topic');
+    const pick = v => { const o = [...topicSel.options].find(o => o.value.toLowerCase().includes(v.toLowerCase())); if (o) topicSel.value = o.value; };
+    if (q) pick(q);
+    document.querySelectorAll('[data-topic]').forEach(a => a.addEventListener('click', () => pick(a.dataset.topic)));
+  }
 
   const y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
