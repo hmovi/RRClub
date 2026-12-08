@@ -587,3 +587,19 @@ video{pointer-events:none}
 @media (max-width:720px){
   .ub-b{grid-row:span 2}
 }
+
+/* What to expect: phone with an auto-scrolling feed */
+.feed-phone{width:min(330px,78vw);justify-self:center;margin-inline:auto}
+.feed-phone .phone-body{transform:rotate(-2deg)}
+.feed-phone:hover .phone-body{transform:rotate(0)}
+.feed-top{position:absolute;inset:0 0 auto;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:3.1rem 1rem .7rem;background:rgba(254,253,251,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:.9rem;color:var(--ink);border-bottom:1px solid var(--line)}
+.feed-top span{font-size:.78rem;opacity:.6}
+.feed{position:absolute;inset:0;overflow:hidden;background:var(--paper);padding-top:92px}
+.feed-track{padding:0 10px;animation:feed 60s linear infinite}
+.feed-track .post{margin-bottom:12px}
+.feed-phone:hover .feed-track{animation-play-state:paused}
+.post{margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 16px -10px rgba(0,0,0,.35)}
+.post img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.post figcaption{padding:.5rem .7rem .65rem;font-size:.78rem;color:rgba(31,31,31,.8);line-height:1.3}
+@keyframes feed{to{transform:translateY(-50%)}}
+@media (prefers-reduced-motion:reduce){.feed{overflow-y:auto}}
