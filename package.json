@@ -1,0 +1,23 @@
+{
+  "name": "rrclub",
+  "version": "1.0.0",
+  "description": "Website for R&R Adventure Club — international ski & snowboard trips, 2027/2028. A Soliton Power company.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hmovi/RRClub.git"
+  },
+  "keywords": ["skiing", "snowboarding", "adventure", "travel", "whistler"],
+  "author": "Soliton Power",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hmovi/RRClub/issues"
+  },
+  "homepage": "https://github.com/hmovi/RRClub#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
