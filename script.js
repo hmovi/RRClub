@@ -73,7 +73,7 @@
   });
 
   // Forms → /api/contact (Vercel function). Falls back to email if it isn't configured yet.
-  const EMAIL = document.body.dataset.email || 'hello@solitonpower.com';
+  const EMAIL = document.body.dataset.email || 'team@restlessreckless.com';
   document.querySelectorAll('form[data-ajax]').forEach(form => {
     const status = form.querySelector('.form-status');
     form.addEventListener('submit', async ev => {

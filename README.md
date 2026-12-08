@@ -36,6 +36,5 @@ Until those are set, the forms show a friendly fallback with the email address.
 Vercel Web Analytics and Speed Insights scripts are included — turn them on in the Vercel project (Analytics tab).
 
 ## Before launch
-- Swap `hello@solitonpower.com` for the club email if it gets its own.
 - Add Instagram / TikTok / YouTube links to the footer and contact page.
 - If a custom domain is added, replace `https://rrclub.vercel.app` in canonical tags, `sitemap.xml` and `robots.txt`.
