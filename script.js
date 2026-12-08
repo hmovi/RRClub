@@ -143,15 +143,6 @@
     } else { seen = true; start(); }
   });
 
-  // Contact page: pre-select the topic from ?topic= or from "Use the form" buttons.
-  const topicSel = document.getElementById('f-topic');
-  if (topicSel) {
-    const q = new URLSearchParams(location.search).get('topic');
-    const pick = v => { const o = [...topicSel.options].find(o => o.value.toLowerCase().includes(v.toLowerCase())); if (o) topicSel.value = o.value; };
-    if (q) pick(q);
-    document.querySelectorAll('[data-topic]').forEach(a => a.addEventListener('click', () => pick(a.dataset.topic)));
-  }
-
   const y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();

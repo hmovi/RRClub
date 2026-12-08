@@ -11,8 +11,8 @@
 //                                so HubSpot records the opt-in for marketing email
 //
 //   Option B: a HubSpot form (no token needed)
-//     HUBSPOT_PORTAL_ID        – 149907793
-//     HUBSPOT_FORM_ID          – the form's GUID from HubSpot → Marketing → Forms
+//     Default: portal 149907793, form "R&R Newsletter Sign-up" (no setup needed).
+//     Override with HUBSPOT_PORTAL_ID / HUBSPOT_FORM_ID.
 //
 // The HubSpot tracking script on every page also captures this form as a fallback
 // if "Collect data from website forms" is switched on in HubSpot.
@@ -62,13 +62,14 @@ export default async function handler(req, res) {
     return ok(res);
   }
 
-  const portal = process.env.HUBSPOT_PORTAL_ID, form = process.env.HUBSPOT_FORM_ID;
+  const portal = process.env.HUBSPOT_PORTAL_ID || '149907793';
+  const form = process.env.HUBSPOT_FORM_ID || '3b51095f-95b5-479a-a0dd-7ea2b4ce17cd';
   if (portal && form) {
-    const r = await fetch(`https://api.hsforms.com/submissions/v3/integration/submit/${portal}/${form}`, {
+    const r = await fetch(`https://api-eu1.hsforms.com/submissions/v3/integration/submit/${portal}/${form}`, {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         fields: [{ name: 'email', value: email }, ...(firstname ? [{ name: 'firstname', value: firstname }] : [])],
-        context: { pageUri: `https://rrclub.vercel.app${page}`, pageName: `Newsletter – ${source}` },
+        context: { pageUri: `https://www.restlessreckless.com${page}`, pageName: `Newsletter – ${source}` },
         legalConsentOptions: { consent: { consentToProcess: true, text: 'Yes, email me the monthly R&R newsletter. Unsubscribe anytime.' } }
       })
     });

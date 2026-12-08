@@ -117,29 +117,19 @@
   <div class="reveal">
     <p class="eyebrow">Plan your adventure</p>
     <h2>Let's build <span class="sand">your trip.</span></h2>
-    <p class="lede" style="margin-top:1.4rem">Give us the basics and we'll come back with ideas, options and a rough budget.</p>
+    <p class="lede" style="margin-top:1.4rem">Tell us your group size, dates, destination, activities and riding level, and we'll come back with ideas, options and a rough budget.</p>
     <p class="muted" style="margin-top:.8rem">Sending this form is free. We'll only ask for the $500 USD deposit once you want us to start the search. <a href="#pricing">How pricing works</a></p>
     <div class="photo-stack" style="margin-top:2.4rem;max-width:440px"><span class="square-accent" aria-hidden="true"></span>
       <figure class="a"><img src="/assets/img/img-4392-sm.webp" srcset="/assets/img/img-4392-sm.webp 720w, /assets/img/img-4392.webp 1800w" sizes="(max-width:720px) 90vw, 40vw" alt="Two riders celebrating on a mountain ridge" loading="lazy" decoding="async"></figure>
       <figure class="b"><img src="/assets/img/img-6768-sm.webp" srcset="/assets/img/img-6768-sm.webp 720w, /assets/img/img-6768.webp 1800w" sizes="(max-width:720px) 60vw, 25vw" alt="Snowboarder at a summit sign in Hokkaido" loading="lazy" decoding="async"></figure>
     </div>
   </div>
-  <form class="form reveal d1" data-ajax data-event="custom_adventure" data-ok="Thanks! We'll be in touch with ideas for your trip soon." style="background:var(--snow);padding:clamp(1.4rem,4vw,2.4rem);border-radius:var(--r);position:relative">
-    <input type="hidden" name="topic" value="Custom ski adventure">
-    <div class="row"><div><label for="c-name">Name</label><input id="c-name" name="name" required autocomplete="name"></div>
+  <form class="form reveal d1" data-ajax data-endpoint="/api/contact-us" data-event="custom_adventure" data-ok="Thanks! We'll get back to you soon." style="background:var(--snow);padding:clamp(1.4rem,4vw,2.4rem);border-radius:var(--r);position:relative">
+    <div class="row"><div><label for="c-name">First name</label><input id="c-name" name="firstname" required autocomplete="given-name"></div>
     <div><label for="c-email">Email</label><input id="c-email" type="email" name="email" required autocomplete="email"></div></div>
-    <div class="row"><div><label for="c-group">Group size</label><select id="c-group" name="group"><option>2–4 people</option><option>5–8 people</option><option>9–12 people</option><option>13+ people</option></select></div>
-    <div><label for="c-dates">When?</label><input id="c-dates" name="dates" placeholder="e.g. late Feb 2027, 5 days"></div></div>
-    <fieldset class="checks"><legend>Where are you thinking?</legend>
-      <label><input type="checkbox" name="region" value="British Columbia"> British Columbia</label><label><input type="checkbox" name="region" value="Alberta"> Alberta</label><label><input type="checkbox" name="region" value="Niseko"> Niseko</label><label><input type="checkbox" name="region" value="Hakuba"> Hakuba</label><label><input type="checkbox" name="region" value="The Alps"> The Alps</label><label><input type="checkbox" name="region" value="Not sure"> Not sure yet</label>
-    </fieldset>
-    <fieldset class="checks"><legend>What do you want to do?</legend>
-      <label><input type="checkbox" name="activities" value="Heli-skiing"> Heli-skiing</label><label><input type="checkbox" name="activities" value="Cat skiing"> Cat skiing</label><label><input type="checkbox" name="activities" value="Snowmobiling"> Snowmobiling</label><label><input type="checkbox" name="activities" value="Backcountry tour"> Backcountry tour</label><label><input type="checkbox" name="activities" value="Resort riding"> Resort riding</label>
-    </fieldset>
-    <div><label for="c-level">Group's riding level</label><select id="c-level" name="level"><option>Mixed</option><option>Beginner–intermediate</option><option>Intermediate–advanced</option><option>Advanced / expert</option></select></div>
-    <div><label for="c-msg">Anything else?</label><textarea id="c-msg" name="message" placeholder="Occasion, budget, must-dos, who's bringing the speaker…"></textarea></div>
+    <div><label for="c-msg">Message</label><textarea id="c-msg" name="message" required placeholder="Group size, dates, where you want to go, what you want to ride and your group's level…"></textarea></div>
     <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem"><button class="btn btn-dark" type="submit">Send my trip idea</button><p class="form-status" role="status" aria-live="polite"></p></div>
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem"><button class="btn btn-dark" type="submit">Send message</button><p class="form-status" role="status" aria-live="polite"></p></div>
   </form>
 </div></section>
 </main>

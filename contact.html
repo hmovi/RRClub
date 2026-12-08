@@ -65,11 +65,9 @@
     </div>
     <div class="social" style="margin-top:1.6rem"><a href="https://www.linkedin.com/company/soliton-power" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a></div>
   </div>
-  <form id="contact-form" class="form reveal d1" data-ajax data-event="contact" data-ok="Thanks! We'll get back to you soon." style="background:var(--snow);padding:clamp(1.4rem,4vw,2.4rem);border-radius:var(--r);position:relative">
-    <div class="row"><div><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name"></div>
+  <form id="contact-form" class="form reveal d1" data-ajax data-endpoint="/api/contact-us" data-event="contact" data-ok="Thanks! We'll get back to you soon." style="background:var(--snow);padding:clamp(1.4rem,4vw,2.4rem);border-radius:var(--r);position:relative">
+    <div class="row"><div><label for="f-name">First name</label><input id="f-name" name="firstname" required autocomplete="given-name"></div>
     <div><label for="f-email">Email</label><input id="f-email" type="email" name="email" required autocomplete="email"></div></div>
-    <div class="row"><div><label for="f-topic">What's it about?</label><select id="f-topic" name="topic"><option>Trip enquiry</option><option>Custom ski adventure</option><option value="Surf trip 2028">Surf trip 2028</option><option>Partnership enquiry</option><option>Working with us</option><option>Something else</option></select></div>
-    <div><label for="f-dest">Destination (optional)</label><select id="f-dest" name="destination"><option value="">Not sure yet</option><option>Canada</option><option>Hokkaido, Japan</option><option>Hakuba, Japan</option><option>France</option><option>Austria</option><option>Switzerland</option><option>Sri Lanka surf 2028</option><option>Tofino surf</option></select></div></div>
     <div><label for="f-msg">Message</label><textarea id="f-msg" name="message" required placeholder="Tell us a bit about you, your level and what you're looking for."></textarea></div>
     <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem"><button class="btn btn-dark" type="submit">Send message</button><p class="form-status" role="status" aria-live="polite"></p></div>
@@ -84,7 +82,7 @@
   <div class="reveal d1">
     <ul class="ticks"><li>Heli-skiing, cat-skiing and snowmobile operators</li><li>Mountain, backcountry and surf guides</li><li>Lodges, chalets, surf camps and hotels</li><li>Transport, rental and repair shops</li><li>Gear and apparel brands, creators and media</li></ul>
     <p class="muted" style="margin-top:1.2rem">We work in Canada, Japan and the Alps, and from 2028 we surf in Tofino and Sri Lanka.</p>
-    <div class="actions" style="margin-top:1.8rem"><a class="btn btn-light arrow" href="mailto:hello@solitonpower.com?subject=Partnership%20enquiry">Email us about a partnership</a><a class="btn btn-line" href="#contact-form" data-topic="Partnership enquiry">Use the form</a></div>
+    <div class="actions" style="margin-top:1.8rem"><a class="btn btn-light arrow" href="mailto:hello@solitonpower.com?subject=Partnership%20enquiry">Email us about a partnership</a><a class="btn btn-line" href="#contact-form">Use the form</a></div>
   </div>
 </div></section>
 </main>

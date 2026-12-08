@@ -20,8 +20,12 @@ Plain HTML/CSS/JS, deployed on Vercel (no build step). `cleanUrls` is on, so `/w
 - **Photos:** our own photos are in `assets/img/` as WebP (`name.webp` full size, `name-sm.webp` small). Destination previews hotlink Unsplash images (allowed by the Unsplash licence) with a credit link.
 - **Videos:** `assets/video/*.mp4` (muted, looping, H.264) with a `.jpg` poster each. Videos lazy-load and only play while on screen.
 
-## Contact & notify forms
-Forms post to `api/contact.js` (a Vercel function) which emails you through [Resend](https://resend.com). In Vercel → Settings → Environment Variables add:
+## HubSpot forms
+- Newsletter signup → `api/newsletter.js` → HubSpot form "R&R Newsletter Sign-up"
+- Contact us (`/contact`, `/custom-adventures`) → `api/contact-us.js` → HubSpot form "R&R Contact Us"
+
+## Notify forms
+The destination "notify me" forms post to `api/contact.js` (a Vercel function) which emails you through [Resend](https://resend.com). In Vercel → Settings → Environment Variables add:
 - `RESEND_API_KEY`
 - `CONTACT_TO` – inbox for enquiries
 - `CONTACT_FROM` – sender on a domain verified in Resend, e.g. `R&R Club <trips@yourdomain.com>`
