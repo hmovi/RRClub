@@ -29,7 +29,9 @@ Forms post to `api/contact.js` (a Vercel function) which emails you through [Res
 Until those are set, the forms show a friendly fallback with the email address.
 
 ## Analytics
-Vercel Web Analytics and Speed Insights scripts are included — turn them on in the Vercel project (Analytics tab).
+Vercel Web Analytics and Speed Insights are properly configured using the official script tag approach for static HTML sites. The `@vercel/analytics` package is also installed for future framework migration options. Turn analytics on in the Vercel project dashboard (Analytics tab).
+
+**Current implementation:** Script tags in `<head>` of all HTML files following the [official Vercel documentation](https://vercel.com/docs/analytics/quickstart) for vanilla HTML sites.
 
 ## Before launch
 - Swap `hello@solitonpower.com` for the club email if it gets its own.
