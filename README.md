@@ -36,6 +36,6 @@ Until those are set, the forms show a friendly fallback with the email address.
 Vercel Web Analytics and Speed Insights scripts are included — turn them on in the Vercel project (Analytics tab).
 
 ## Before launch
-- Add Instagram / TikTok / YouTube links to the footer and contact page.
+- Instagram and YouTube are linked in the footer (channels launch 2027). Add TikTok and the contact page links if wanted.
 - Canonical tags, `sitemap.xml` and `robots.txt` use `https://www.restlessreckless.com`.
 - Google Tag Manager container `GTM-WR6L3QTS` is in the `<head>` and `<body>` of every page.
