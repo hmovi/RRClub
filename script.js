@@ -143,6 +143,32 @@
     } else { seen = true; start(); }
   });
 
+
+  // Travel notebook (page-flip photo booklet)
+  document.querySelectorAll('[data-notebook]').forEach(nb => {
+    const leaves = [...nb.querySelectorAll('.nb-leaf')];
+    const count = nb.querySelector('[data-nb-count]');
+    const book = nb.querySelector('.nb-book');
+    let cur = 0;
+    leaves.forEach((l, k) => l.style.setProperty('--z', k));
+    const render = () => {
+      leaves.forEach((l, k) => l.classList.toggle('flipped', k < cur));
+      if (count) count.textContent = 'Page ' + (cur + 1) + ' of ' + leaves.length;
+      [cur + 1, cur + 2].forEach(k => leaves[k]?.querySelectorAll('img').forEach(im => { im.loading = 'eager'; }));
+    };
+    const go = d => { cur = (cur + d + leaves.length) % leaves.length; render(); };
+    // wrapping back to page 1 un-flips everything at once
+    nb.querySelector('[data-nb-next]')?.addEventListener('click', () => go(1));
+    nb.querySelector('[data-nb-prev]')?.addEventListener('click', () => go(-1));
+    book.addEventListener('click', () => go(1));
+    nb.tabIndex = 0;
+    nb.addEventListener('keydown', e => { if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1); });
+    let x0 = null;
+    book.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+    book.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1); x0 = null; }, { passive: true });
+    render();
+  });
+
   const y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();
