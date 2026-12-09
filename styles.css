@@ -631,3 +631,4 @@ video{pointer-events:none}
 .nb-count{font-size:.9rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#6b665d;text-align:center}
 @media (prefers-reduced-motion:reduce){.nb-leaf{transition:opacity .2s}}
 @media (max-width:520px){.notebook{margin-left:14px;margin-right:6px}.nb-controls .btn{padding-left:1rem;padding-right:1rem}}
+.bento .t-wide img[src*="swiss-train"]{object-position:50% 42%;transform-origin:30% 50%}
