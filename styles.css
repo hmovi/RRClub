@@ -632,3 +632,28 @@ video{pointer-events:none}
 @media (prefers-reduced-motion:reduce){.nb-leaf{transition:opacity .2s}}
 @media (max-width:520px){.notebook{margin-left:14px;margin-right:6px}.nb-controls .btn{padding-left:1rem;padding-right:1rem}}
 .bento .t-wide img[src*="swiss-train"]{object-position:50% 42%;transform-origin:30% 50%}
+
+/* ---------- Trip details ---------- */
+.trip-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.trip-fact{border-radius:22px;padding:1.4rem 1.5rem;background:var(--snow)}
+.trip-fact small{display:block;font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
+.trip-fact b{display:block;font-size:clamp(1.3rem,2.2vw,1.65rem);letter-spacing:-.02em;line-height:1.15;margin-top:.5rem}
+.trip-fact b+b{margin-top:.2rem}
+.trip-fact span{display:block;margin-top:.4rem;font-size:.95rem;opacity:.75}
+.trip-fact.hl{background:var(--mist)}
+.trip-fact.dk{background:var(--ink);color:var(--paper)}
+.bg-snow .trip-fact{background:var(--paper)}
+.trip-addon{margin-top:1.6rem;padding:1.1rem 1.3rem;border-radius:18px;background:var(--mist);font-size:1rem;max-width:30em}
+.trip-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.trip-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:24px;padding:1.5rem;background:var(--paper);color:inherit;text-decoration:none;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
+.trip-card:hover{transform:translateY(-5px);box-shadow:0 24px 50px -32px rgba(31,31,31,.4);border-color:transparent}
+.trip-card .tag{align-self:flex-start;font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:var(--mist);padding:.35em .8em;border-radius:999px;margin-bottom:1rem}
+.trip-card h3{font-size:1.4rem;line-height:1.1}
+.trip-card dl{margin-top:1.1rem;display:grid;gap:.5rem;font-size:.98rem;flex:1}
+.trip-card dl div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:.5rem}
+.trip-card dt{color:rgba(31,31,31,.65)}
+.trip-card dd{font-weight:600;text-align:right}
+.trip-card .go{margin-top:1.2rem;font-weight:600;display:inline-flex;gap:.4rem}
+.trip-card .go::after{content:"→";transition:transform .25s var(--ease)}
+.trip-card:hover .go::after{transform:translateX(5px)}
+.bg-snow .trip-card{background:var(--paper)}
