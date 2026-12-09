@@ -134,6 +134,9 @@ a.chip:hover{background:rgba(255,255,255,.28)}
 .photo-stack figure img{width:100%;height:100%;object-fit:cover}
 .photo-stack .a{inset:0 18% 14% 0}
 .photo-stack .b{inset:38% 0 0 46%;border:8px solid var(--paper)}
+.photo-stack.ps-custom .a img{object-position:70% 50%}
+.photo-stack.ps-custom .b{inset:54% 0 0 56%}
+.photo-stack.ps-custom .b img{object-position:30% 50%}
 .square-accent{position:absolute;width:34%;aspect-ratio:1;background:var(--mist);right:4%;top:-5%;z-index:-1}
 
 /* ---------- Phones ---------- */
