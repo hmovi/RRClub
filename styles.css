@@ -780,3 +780,34 @@ video{pointer-events:none}
 .wx-spot .wx-meta p{text-align:left!important;max-width:none}
 .wx-spot .wx-meta p+p{margin-top:.5rem}
 @media (max-width:860px){.wx-spot{grid-template-columns:1fr}.wx-spot .wx-row{margin:0;padding:12px 0 0;overflow:visible}.wx-spot .wx-card{flex:none}}
+
+/* ===== Trip cards: gold accents to match the snow & surf cards ===== */
+.trip-cards{counter-reset:trip}
+.trip-card{position:relative;counter-increment:trip}
+.trip-card::before{content:"0" counter(trip);position:absolute;top:1.55rem;right:1.5rem;font:500 .9rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;color:var(--sand-deep)}
+.trip-card:hover{border-color:var(--sand);box-shadow:0 24px 50px -30px rgba(138,106,80,.55)}
+.trip-card dt{font:500 .68rem/1.9 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase}
+.trip-card dl div:nth-child(3) dd{color:var(--sand-deep);font-weight:700}
+.trip-card dl div:last-child{border:0;padding:0;margin-top:.45rem;align-self:flex-start;display:inline-flex;gap:.5rem;align-items:center;background:var(--sand-deep);color:var(--paper);border-radius:6px;padding:7px 10px}
+.trip-card dl div:last-child dt,.trip-card dl div:last-child dd{color:var(--paper);font:600 .66rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase}
+.trip-card dl div:last-child dt{opacity:.8}
+.trip-card dl{align-content:start}
+.trip-card .go{color:var(--sand-deep)}
+
+/* ===== Mobile home: lighter and shorter ===== */
+@media (max-width:760px){
+  .section{padding-block:3.4rem}
+  .section-tight{padding-block:2.4rem}
+  .m-hide{display:none!important}
+  .m-slim .photo-stack{display:none}
+  .sec-head{margin-bottom:1.6rem}
+  /* trip cards and experience tiles swipe sideways */
+  .trip-cards,.bento{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-4vw;padding:6px 4vw 12px;gap:12px;scrollbar-width:none}
+  .trip-cards::-webkit-scrollbar,.bento::-webkit-scrollbar{display:none}
+  .trip-card{flex:0 0 80%;scroll-snap-align:start}
+  .bento .tile{flex:0 0 74%;height:300px;scroll-snap-align:start;grid-column:auto!important;grid-row:auto!important}
+  .bento .t-note{flex-basis:80%}
+  .bento .tile p{display:none}
+  .bento .t-note p{display:block}
+}
+.trip-card dl div{align-items:baseline}
