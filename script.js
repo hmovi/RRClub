@@ -31,7 +31,7 @@
   // Videos: every video autoplays (muted + inline). If the browser or phone blocks it
   // (iPhone Low Power Mode, Safari autoplay settings, data saver), the first tap, click,
   // scroll or key press anywhere on the page starts all of them.
-  const vids = [...document.querySelectorAll('video')];
+  const vids = [...document.querySelectorAll('video:not([data-reel])')];
   const kick = v => {
     if (v.dataset.vis === '0') return;
     v.muted = true; v.defaultMuted = true; v.playsInline = true;
