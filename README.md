@@ -17,7 +17,7 @@ Plain HTML/CSS/JS, deployed on Vercel (no build step). `cleanUrls` is on, so `/w
 
 ## Editing
 - **Text:** edit the HTML file for the page. Styles live in `styles.css` (Soliton Power colours are the CSS variables at the top).
-- **Photos:** our own photos are in `assets/img/` as WebP (`name.webp` full size, `name-sm.webp` small). Destination previews hotlink Unsplash images (allowed by the Unsplash licence) with a credit link.
+- **Photos:** our own photos are in `assets/img/` as WebP (`name.webp` full size, `name-sm.webp` small). Destination previews use stock photos until our own trip photos replace them.
 - **Videos:** `assets/video/*.mp4` (muted, looping, H.264) with a `.jpg` poster each. Videos lazy-load and only play while on screen.
 
 ## HubSpot forms

@@ -246,7 +246,6 @@ a.chip:hover{background:rgba(255,255,255,.28)}
 .dest-photos{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;height:clamp(260px,38vw,460px)}
 .dest-photos figure{border-radius:22px;overflow:hidden;position:relative}
 .dest-photos img{width:100%;height:100%;object-fit:cover}
-.credit{position:absolute;right:.7rem;bottom:.6rem;font-size:.72rem;background:rgba(0,0,0,.4);color:#fff;padding:.15rem .55rem;border-radius:999px;text-decoration:none}
 .soon-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;padding:clamp(1.6rem,4vw,2.6rem);border-radius:var(--r);background:var(--ink);color:var(--paper);position:relative;overflow:hidden}
 .soon-banner::before{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;background:var(--mist);opacity:.12}
 .soon-banner h3{font-size:clamp(1.5rem,3vw,2.2rem);text-transform:uppercase}
