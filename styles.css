@@ -811,3 +811,15 @@ video{pointer-events:none}
   .bento .t-note p{display:block}
 }
 .trip-card dl div{align-items:baseline}
+
+/* ===== Home: tighter vertical rhythm ===== */
+body.home .section{padding-block:clamp(3.25rem,6vw,5.5rem)}
+body.home .section-tight{padding-block:clamp(2rem,4vw,3.5rem)}
+body.home .wx-sec,body.home .reel-sec{padding-bottom:clamp(2.75rem,5vw,4.5rem)}
+/* two plain (white) sections in a row: don't stack both paddings */
+body.home .section:not(.bg-snow):not(.bg-ink):not(.hero) + .section:not(.bg-snow):not(.bg-ink),
+body.home .section:not(.bg-snow):not(.bg-ink):not(.hero) + .section-tight{padding-top:clamp(1.25rem,2.5vw,2rem)}
+@media (max-width:760px){
+  body.home .section{padding-block:2.75rem}
+  body.home .section:not(.bg-snow):not(.bg-ink):not(.hero) + .section:not(.bg-snow):not(.bg-ink){padding-top:1rem}
+}
