@@ -1,10 +1,7 @@
 // Snow & surf report: renders /api/conditions into the home page (#conditions).
 (() => {
-  const root = document.getElementById('conditions');
-  if (!root) return;
-  const snowEl = root.querySelector('[data-wx="snow"]');
-  const surfEl = root.querySelector('[data-wx="surf"]');
-  const updEl = root.querySelector('[data-wx="updated"]');
+  const roots = [...document.querySelectorAll('[data-wx-root]')];
+  if (!roots.length) return;
 
   const cloud = (x = 0, y = 0, fill = '#cfd8de') =>
     `<path transform="translate(${x} ${y})" fill="${fill}" d="M19 46h28a10 10 0 0 0 1-20 14 14 0 0 0-27-4 9 9 0 0 0-2 24z"/>`;
@@ -45,16 +42,16 @@
       })
       .join('')}</div>`;
 
-  const snowCard = (s, i) => `<article class="wx-card${s.home ? ' home' : ''}">
-      <header><span class="wx-rank">${String(i + 1).padStart(2, '0')}</span><div class="wx-name"><h3>${esc(s.name)}</h3><p>${esc(s.region)} · ${esc(s.country)}</p></div>${icon(s.now.icon, LABEL[s.now.icon] || '')}</header>
+  const snowCard = (s, i, rank = String(i + 1).padStart(2, '0'), home = s.home) => `<article class="wx-card${home ? ' home' : ''}">
+      <header><span class="wx-rank">${rank}</span><div class="wx-name"><h3>${esc(s.name)}</h3><p>${esc(s.region)} · ${esc(s.country)}</p></div>${icon(s.now.icon, LABEL[s.now.icon] || '')}</header>
       <p class="wx-big"><b>${s.total}</b><span>cm</span><small>next 7 days</small></p>
       <div class="wx-badges">${s.storm72 >= 10 ? `<span class="wx-badge">Storm ${s.storm72} cm / 72h</span>` : ''}${s.rainAtTop ? `<span class="wx-badge line">Rain at top ${title(s.rainAtTop)}</span>` : ''}${s.storm72 < 10 && !s.rainAtTop ? `<span class="wx-badge soft">${s.total ? 'Light snow' : 'Dry spell'}</span>` : ''}</div>
       ${bars(s.days, 'snow', Math.max(12, ...s.days.map((d) => d.snow)), (v) => v)}
       <p class="wx-foot">${s.now.temp}°C at ${s.alt.toLocaleString('en-CA')} m · wind ${s.now.wind} km/h</p>
     </article>`;
 
-  const surfCard = (s) => `<article class="wx-card surf">
-      <header><span class="wx-rank">Surf</span><div class="wx-name"><h3>${esc(s.name)}</h3><p>${esc(s.region)} · ${esc(s.country)}</p></div>${icon('waves', 'Waves')}</header>
+  const surfCard = (s, i, rank = 'Surf') => `<article class="wx-card surf">
+      <header><span class="wx-rank">${rank}</span><div class="wx-name"><h3>${esc(s.name)}</h3><p>${esc(s.region)} · ${esc(s.country)}</p></div>${icon('waves', 'Waves')}</header>
       <p class="wx-big"><b>${s.wave}</b><span>m</span><small>waves now · ${s.waveFt} ft</small></p>
       <div class="wx-badges"><span class="wx-badge">${esc(s.rating)} · ${s.swell.height} m @ ${s.swell.period}s ${s.swell.dir}</span><span class="wx-badge line">${esc(s.now.windType)} · ${s.now.wind} km/h ${s.now.windDir}</span></div>
       ${bars(s.days, 'wave', Math.max(2.5, ...s.days.map((d) => d.wave || 0)), (v) => v.toFixed(1))}
@@ -62,18 +59,29 @@
     </article>`;
 
   const skeleton = (n) => Array.from({ length: n }, () => '<article class="wx-card skel" aria-hidden="true"></article>').join('');
-  snowEl.innerHTML = skeleton(5);
-  surfEl.innerHTML = skeleton(2);
+  const SKEL = { snow: 5, surf: 2, spot: 1 };
+  roots.forEach((r) => { r.querySelector('[data-wx="cards"]').innerHTML = skeleton(SKEL[r.dataset.mode] || 1); });
+
+  const render = (r, d) => {
+    const el = r.querySelector('[data-wx="cards"]');
+    const mode = r.dataset.mode;
+    let html = '';
+    if (mode === 'snow') html = d.snow.map((s, i) => snowCard(s, i)).join('');
+    else if (mode === 'surf') html = d.surf.map((s, i) => surfCard(s, i)).join('');
+    else {
+      const id = r.dataset.spot;
+      const sn = d.snow.find((x) => x.id === id);
+      const sf = d.surf.find((x) => x.id === id);
+      html = sn ? snowCard(sn, 0, 'Live', false) : sf ? surfCard(sf, 0, 'Live') : '';
+    }
+    if (!html) { r.hidden = true; return; }
+    el.innerHTML = html;
+    const upd = r.querySelector('[data-wx="updated"]');
+    if (upd) upd.textContent = `Forecast updated ${new Date(d.updated).toLocaleString(undefined, { weekday: 'short', hour: 'numeric', minute: '2-digit' })} · refreshes every ${d.refreshHours} hours`;
+  };
 
   fetch('/api/conditions')
-    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-    .then((d) => {
-      snowEl.innerHTML = d.snow.map(snowCard).join('');
-      surfEl.innerHTML = d.surf.map(surfCard).join('');
-      if (!d.snow.length) root.querySelector('[data-wx-group="snow"]').hidden = true;
-      if (!d.surf.length) root.querySelector('[data-wx-group="surf"]').hidden = true;
-      const t = new Date(d.updated);
-      updEl.textContent = `Forecast updated ${t.toLocaleString(undefined, { weekday: 'short', hour: 'numeric', minute: '2-digit' })} · refreshes every ${d.refreshHours} hours`;
-    })
-    .catch(() => { root.hidden = true; });
+    .then((res) => (res.ok ? res.json() : Promise.reject(res.status)))
+    .then((d) => roots.forEach((r) => render(r, d)))
+    .catch(() => roots.forEach((r) => { r.hidden = true; }));
 })();

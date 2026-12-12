@@ -773,3 +773,11 @@ video{pointer-events:none}
   .wx-meta p:last-child{text-align:left}
 }
 @media (prefers-reduced-motion:reduce){.wx-ico *,.wx-bar .b,.wx-card.skel{animation:none!important}}
+/* single-spot live conditions (trip pages) */
+.wx-spot{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,440px);gap:clamp(1.6rem,5vw,4.5rem);align-items:center}
+.wx-spot .wx-row{display:block}
+.wx-spot .wx-card{min-height:320px}
+.wx-spot .wx-meta{display:block;margin-top:1.4rem}
+.wx-spot .wx-meta p{text-align:left!important;max-width:none}
+.wx-spot .wx-meta p+p{margin-top:.5rem}
+@media (max-width:860px){.wx-spot{grid-template-columns:1fr}.wx-spot .wx-row{margin:0;padding:12px 0 0;overflow:visible}.wx-spot .wx-card{flex:none}}
