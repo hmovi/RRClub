@@ -58,7 +58,7 @@
       <p class="wx-big"><b>${s.wave}</b><span>m</span><small>waves now · ${s.waveFt} ft</small></p>
       <div class="wx-badges"><span class="wx-badge">${esc(s.rating)} · ${s.swell.height} m @ ${s.swell.period}s ${s.swell.dir}</span><span class="wx-badge line">${esc(s.now.windType)} · ${s.now.wind} km/h ${s.now.windDir}</span></div>
       ${bars(s.days, 'wave', Math.max(2.5, ...s.days.map((d) => d.wave || 0)), (v) => v.toFixed(1))}
-      <p class="wx-foot"><span class="wx-mini">${icon(s.now.icon, LABEL[s.now.icon] || '')}</span>${s.now.temp}°C air${s.water != null ? ` · ${s.water}°C water` : ''}${s.best ? ` · best ${title(s.best.label)} ${s.best.wave} m` : ''}</p>
+      <p class="wx-foot"><span class="wx-mini">${icon(s.now.icon, LABEL[s.now.icon] || '')}</span>${s.now.temp}°C air${s.water != null ? ` · ${s.water}°C water` : ''}${s.best ? ` · best ${s.best.label === 'NOW' ? 'today' : title(s.best.label)} ${s.best.wave} m` : ''}</p>
     </article>`;
 
   const skeleton = (n) => Array.from({ length: n }, () => '<article class="wx-card skel" aria-hidden="true"></article>').join('');
