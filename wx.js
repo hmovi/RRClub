@@ -1,7 +1,8 @@
 // Snow & surf report: renders /api/conditions into the home page (#conditions).
 (() => {
   const roots = [...document.querySelectorAll('[data-wx-root]')];
-  if (!roots.length) return;
+  const ticker = document.querySelector('[data-wx-ticker]');
+  if (!roots.length && !ticker) return;
 
   const cloud = (x = 0, y = 0, fill = '#cfd8de') =>
     `<path transform="translate(${x} ${y})" fill="${fill}" d="M19 46h28a10 10 0 0 0 1-20 14 14 0 0 0-27-4 9 9 0 0 0-2 24z"/>`;
@@ -62,6 +63,32 @@
   const SKEL = { snow: 5, surf: 2, spot: 1 };
   roots.forEach((r) => { r.querySelector('[data-wx="cards"]').innerHTML = skeleton(SKEL[r.dataset.mode] || 1); });
 
+  const runTicker = (d) => {
+    if (!ticker) return;
+    const items = [
+      ...d.snow.map((s) => ({ ico: icon(s.now.icon, LABEL[s.now.icon] || ''), name: `${s.name} · Snow`, info: `${s.total} cm next 7 days · ${s.now.temp}°C` })),
+      ...d.surf.map((s) => ({ ico: icon('waves', 'Waves'), name: `${s.name} · Surf`, info: `${s.wave} m waves · ${s.rating}${s.water != null ? ` · ${s.water}°C water` : ''}` })),
+    ];
+    if (!items.length) return;
+    // alternate snow and surf so both show up often
+    const sn = items.filter((x) => x.name.endsWith('Snow')), sf = items.filter((x) => x.name.endsWith('Surf'));
+    const order = []; for (let i = 0; i < Math.max(sn.length, sf.length * 2); i++) { if (sn[i]) order.push(sn[i]); if (i % 2 === 0 && sf[i / 2]) order.push(sf[i / 2]); }
+    const slot = ticker.querySelector('[data-wx="slot"]');
+    const show = (it) => { slot.innerHTML = `${it.ico}<span class="wx-tick-txt"><b>${esc(it.name)}</b><span>${esc(it.info)}</span></span>`; };
+    let i = 0; show(order[0]); ticker.hidden = false;
+    if (order.length < 2) return;
+    let paused = false;
+    ticker.addEventListener('mouseenter', () => { paused = true; });
+    ticker.addEventListener('mouseleave', () => { paused = false; });
+    setInterval(() => {
+      if (paused || document.hidden) return;
+      i = (i + 1) % order.length;
+      slot.classList.add('out');
+      setTimeout(() => { show(order[i]); slot.classList.remove('out'); }, 350);
+    }, 4000);
+  };
+
+
   const render = (r, d) => {
     const el = r.querySelector('[data-wx="cards"]');
     const mode = r.dataset.mode;
@@ -82,6 +109,6 @@
 
   fetch('/api/conditions')
     .then((res) => (res.ok ? res.json() : Promise.reject(res.status)))
-    .then((d) => roots.forEach((r) => render(r, d)))
+    .then((d) => { roots.forEach((r) => render(r, d)); runTicker(d); })
     .catch(() => roots.forEach((r) => { r.hidden = true; }));
 })();

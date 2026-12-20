@@ -945,3 +945,20 @@ body.home .section:not(.bg-snow):not(.bg-ink):not(.hero) + .section-tight{paddin
 @media (max-width:900px){.rrc-wrap{grid-template-columns:1fr}.cal-card{grid-template-columns:1fr}}
 @media (max-width:560px){.rrc-day{min-height:54px}.rrc-chip{font-size:0;padding:0;min-height:.5rem;margin-top:2px}.rrc-chip.rrc-onsale{min-height:.5rem}.rrc-dow span{letter-spacing:0;font-size:.65rem;text-align:center;padding:0 0 .4rem}.rrc-num{text-align:center;padding:0}.rrc-today .rrc-num{align-self:center;margin:0;padding:0 .35rem}}
 .rrc-cal{position:sticky;top:96px}@media (max-width:900px){.rrc-cal{position:static}}
+
+/* Live conditions ticker (home, top right of trips) */
+.wx-tick-wrap{position:relative}
+.wx-tick{position:absolute;top:0;right:0;display:flex;align-items:center;gap:12px;min-width:260px;max-width:400px;padding:10px 18px 10px 14px;background:var(--paper);border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;box-shadow:0 14px 30px -22px rgba(31,31,31,.45);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.wx-tick[hidden]{display:none}
+.wx-tick:hover{transform:translateY(-2px);box-shadow:0 18px 36px -22px rgba(31,31,31,.5)}
+.wx-tick-live{display:flex;align-items:center;gap:6px;font:500 .6rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--sand-deep);padding-right:12px;border-right:1px solid var(--line);align-self:stretch}
+.wx-tick-live i{width:7px;height:7px;border-radius:50%;background:#3fae6a;box-shadow:0 0 0 0 rgba(63,174,106,.6);animation:wxPulse 2s infinite}
+@keyframes wxPulse{0%{box-shadow:0 0 0 0 rgba(63,174,106,.55)}70%{box-shadow:0 0 0 7px rgba(63,174,106,0)}100%{box-shadow:0 0 0 0 rgba(63,174,106,0)}}
+.wx-tick-slot{display:flex;align-items:center;gap:10px;min-width:0;flex:1;transition:opacity .35s ease,transform .35s ease}
+.wx-tick-slot.out{opacity:0;transform:translateY(6px)}
+.wx-tick-slot .wx-ico{width:34px;height:34px}
+.wx-tick-txt{display:flex;flex-direction:column;min-width:0;line-height:1.2}
+.wx-tick-txt b{font-size:.92rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wx-tick-txt span{font:500 .66rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:rgba(31,31,31,.62);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:1180px){.wx-tick{position:static;margin:0 0 1.6rem;width:max-content;max-width:100%}}
+@media (prefers-reduced-motion:reduce){.wx-tick-slot{transition:none}.wx-tick-live i{animation:none}}
