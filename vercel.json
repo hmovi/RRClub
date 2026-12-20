@@ -58,6 +58,11 @@
       "source": "/symphony57",
       "destination": "/adventures",
       "permanent": true
+    },
+    {
+      "source": "/custom-adventures",
+      "destination": "/custom-travel-adventures",
+      "permanent": true
     }
   ]
 }

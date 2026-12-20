@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Restless & Reckless Adventure Club//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:R&R · Custom ski adventures
+X-WR-CALNAME:R&R · Custom travel adventures
 X-WR-TIMEZONE:America/Vancouver
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H

@@ -22,7 +22,7 @@ Plain HTML/CSS/JS, deployed on Vercel (no build step). `cleanUrls` is on, so `/w
 
 ## HubSpot forms
 - Newsletter signup → `api/newsletter.js` → HubSpot form "R&R Newsletter Sign-up"
-- Contact us (`/contact`, `/custom-adventures`) → `api/contact-us.js` → HubSpot form "R&R Contact Us"
+- Contact us (`/contact`, `/custom-travel-adventures`, `/custom-daily-adventures`) → `api/contact-us.js` → HubSpot form "R&R Contact Us"
 
 ## Notify forms
 The destination "notify me" forms post to `api/contact.js` (a Vercel function) which emails you through [Resend](https://resend.com). In Vercel → Settings → Environment Variables add:
