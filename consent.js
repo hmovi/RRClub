@@ -110,7 +110,7 @@
       '<div class="ck-text"><b>Your privacy choices</b>' +
       '<p>We use essential storage to run this site. With your permission we also use analytics and HubSpot tracking. Nothing optional loads until you choose. See our <a href="' + CFG.cookies + '">Cookie policy</a>.</p></div>' +
       '<div class="ck-actions"><button type="button" class="ck-btn" data-ck="reject">Reject all</button>' +
-      '<button type="button" class="ck-btn" data-ck="customise">Customise</button>' +
+      '<button type="button" class="ck-btn" data-ck="customize">Customize</button>' +
       '<button type="button" class="ck-btn" data-ck="accept">Accept all</button></div></section>');
     document.body.appendChild(banner);
     banner.addEventListener('click', function (e) {

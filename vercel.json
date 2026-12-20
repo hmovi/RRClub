@@ -53,6 +53,11 @@
       "source": "/daily-adventures/vancouver",
       "destination": "/daily-adventures/vancouver-hiking",
       "permanent": true
+    },
+    {
+      "source": "/symphony57",
+      "destination": "/adventures",
+      "permanent": true
     }
   ]
 }

@@ -1,8 +1,8 @@
 # The Restless & Reckless Adventure Club
 
-> Ski bums by trade. The Restless & Reckless Adventure Club (R&R Adventure Club) is an adventure company out of Whistler, Canada. It runs small-group ski, snowboard, surf and bike trips, weekend hike and bike daily adventures in London and Vancouver, and plans custom ski adventures for private groups. Trips were run privately for friends for years; 2027/28 is the first season open to everyone. Part of the Soliton Power group (https://www.solitonpower.com).
+> Ski bums by trade. The Restless & Reckless Adventure Club (R&R Adventure Club) is an adventure company out of Whistler, Canada. It runs small-group ski, snowboard and surf trips, plans custom ski adventures for private groups, and runs weekend hike and bike daily adventures in London and Vancouver that are free and volunteer run whenever possible. Trips were run privately for friends for years; 2027/28 is the first season open to everyone. Part of the Soliton Power group (https://www.solitonpower.com).
 
-Contact: team@restlessreckless.com. Social: Instagram (https://www.instagram.com/restlessrecklessclub/) and YouTube (https://www.youtube.com/channel/UCu6mg7e9i7uWWE46WO-vRRg) go live in February 2027. The home page has a video deck of real clips from our 2025/2026 trips (no stock footage).
+Contact: team@restlessreckless.com. Social: Instagram (https://www.instagram.com/restlessrecklessclub/) and YouTube (https://www.youtube.com/channel/UCu6mg7e9i7uWWE46WO-vRRg) launch in 2027. The home page has a video deck of real clips from our 2025/2026 trips (no stock footage).
 
 ## 2027/28 trips (about 20 people per trip, prices per person in USD)
 
@@ -10,28 +10,32 @@ Contact: team@restlessreckless.com. Social: Instagram (https://www.instagram.com
 - [Whistler 2028: snowboard and ski](https://www.restlessreckless.com/adventures/whistler-2028): January 10-19, 2028. $5,000. On sale May 1, 2027.
 - [Sri Lanka surf 2028](https://www.restlessreckless.com/adventures/sri-lanka-surf-2028): January 22 to February 2, 2028. $2,800. On sale July 1, 2027.
 - [Hokkaido Japow Extreme 2028](https://www.restlessreckless.com/adventures/hokkaido): February 5-15, 2028. $4,500. On sale July 2027.
-- [All adventures](https://www.restlessreckless.com/adventures): every trip and destination, including Banff and the Alps (France, Austria, Switzerland, coming soon).
+- [All 27/28 trips](https://www.restlessreckless.com/adventures): every trip and destination, including Banff, Hakuba and the Alps (France, Austria and Switzerland, coming soon; dates announced when confirmed).
 
 ## Custom ski adventures
 
-- [Custom adventures](https://www.restlessreckless.com/custom-adventures): private heli-skiing, cat skiing, snowmobiling and guided backcountry trips in Canada, Japan and the Alps. A $500 USD deposit starts the search; R&R charges a 20% commission for planning and running the trip.
+- [Custom adventures](https://www.restlessreckless.com/custom-adventures): private heli-skiing, cat skiing, snowmobiling and guided backcountry trips in Canada, Japan and the Alps, planned around the group's dates. A $500 USD deposit starts the search; R&R charges a 20% commission for planning and running the trip.
 
-## About
+## Daily adventures (spring and summer weekends)
 
-- [Who we are](https://www.restlessreckless.com/who-we-are): the crew and the club's story
-- [What to expect](https://www.restlessreckless.com/what-to-expect): a typical trip day, who comes, and how trip leaders help
-- [Symphony57](https://www.restlessreckless.com/symphony57): the club's in-house snowboard and apparel brand, coming soon
-- [Contact](https://www.restlessreckless.com/contact): trip enquiries and partnerships
-- [Privacy policy](https://www.restlessreckless.com/privacy): how personal information is handled
-- [Cookie policy](https://www.restlessreckless.com/cookies): cookies and consent choices
+Daily adventures are 4 to 8 hours of hiking or biking within a reasonable commute. They usually start and end at a local café or pub. For trips outside the city, transport is included in the ticket. The club keeps them free and volunteer run whenever possible. Partners provide bikes at the meet-up spot; bringing your own is encouraged. The 2027 and 2028 calendar is coming soon. Biking in London starts in 2028.
 
-## Daily adventures
-Daily adventures usually start and end at a local café or pub, in both Vancouver and London. For trips outside the city, transport is included in the ticket. The 2027 and 2028 calendar is coming soon.
-
-- [Daily adventures](https://www.restlessreckless.com/daily-adventures): weekend hike and bike day trips of 4 to 8 hours every spring and summer, within a reasonable commute. Partners provide bikes at the meet-up spot; bringing your own is encouraged. 2027/28 calendar coming soon.
-- [London, UK](https://www.restlessreckless.com/daily-adventures/london): 2027/28 calendar coming soon.
-- [Vancouver hiking](https://www.restlessreckless.com/daily-adventures/vancouver-hiking): 7 day hikes of 2 to 8 hours (Lynn Peak, St. Mark's Summit, Mount Seymour, Stawamus Chief, Sea to Summit, Elfin Lakes, Garibaldi Lake).
-- [Vancouver biking](https://www.restlessreckless.com/daily-adventures/vancouver-biking): Stanley Park Seawall, Seaside Greenway, Richmond West & South Dyke trails; bikes provided by partners.
+- [Daily adventures](https://www.restlessreckless.com/daily-adventures): overview of all locations
+- [What to expect](https://www.restlessreckless.com/daily-adventures/what-to-expect): how a daily adventure day runs
+- [London hiking](https://www.restlessreckless.com/daily-adventures/london): 10 hikes of 2 to 8 hours (Box Hill, Seven Sisters, Devil's Dyke, Ditchling Beacon, Ivinghoe Beacon, Alfriston and the Cuckmere, Richmond Park Tamsin Trail, Virginia Water, Epping Forest, Wendover Woods)
+- [Vancouver hiking](https://www.restlessreckless.com/daily-adventures/vancouver-hiking): 7 hikes of 2 to 8 hours (Lynn Peak, St. Mark's Summit, Mount Seymour, Stawamus Chief, Sea to Summit, Elfin Lakes, Garibaldi Lake)
+- [Vancouver biking](https://www.restlessreckless.com/daily-adventures/vancouver-biking): Stanley Park Seawall, Seaside Greenway, Richmond West and South Dyke trails
 
 ## Calendar
-- [Calendar](https://www.restlessreckless.com/calendar): every trip, on-sale date and daily adventure. Subscribe: https://www.restlessreckless.com/calendar.ics
+
+- [Calendar](https://www.restlessreckless.com/calendar): every trip, on-sale date and daily adventure in one place. Each trip and activity page also shows its own filtered calendar.
+- Subscribe to all activities (iCalendar): https://www.restlessreckless.com/calendar.ics
+- Event data (JSON): https://www.restlessreckless.com/assets/data/events.json
+
+## About and partnerships
+
+- [Who we are](https://www.restlessreckless.com/who-we-are): the founder, the crew and the club's story. The club has partners and friends in different countries who help organize, run and operate its trips.
+- [Partner with us](https://www.restlessreckless.com/contact#partners): the club wants to expand its offering and welcomes anyone who provides local services (guides, lodges, transport, rentals, surf schools, cafés and pubs, brands, volunteers) or who wants to link up.
+- [What to expect on a trip](https://www.restlessreckless.com/what-to-expect): a typical ski trip day, who comes, and how trip leaders help
+- [Contact](https://www.restlessreckless.com/contact): trip enquiries and partnerships
+- [Privacy policy](https://www.restlessreckless.com/privacy) · [Cookie policy](https://www.restlessreckless.com/cookies)
