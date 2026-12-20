@@ -1,176 +1,218 @@
 {
-  "updated": "2026-12-20",
-  "activities": [
-    {
-      "id": "whistler-2028",
-      "name": "Whistler 2028",
-      "category": "ski",
-      "url": "/adventures/whistler-2028",
-      "location": "Whistler, BC, Canada"
-    },
-    {
-      "id": "hokkaido",
-      "name": "Hokkaido, Japan",
-      "category": "ski",
-      "url": "/adventures/hokkaido",
-      "location": "Sapporo & Niseko, Japan"
-    },
-    {
-      "id": "canada",
-      "name": "Banff",
-      "category": "ski",
-      "url": "/adventures/canada",
-      "location": "Banff, AB, Canada",
-      "tba": "Dates are announced when the trip is confirmed."
-    },
-    {
-      "id": "hakuba",
-      "name": "Hakuba, Japan",
-      "category": "ski",
-      "url": "/adventures/hakuba",
-      "location": "Hakuba, Japan",
-      "tba": "Dates are announced when the trip is confirmed."
-    },
-    {
-      "id": "france",
-      "name": "France",
-      "category": "ski",
-      "url": "/adventures/france",
-      "location": "French Alps",
-      "tba": "Coming soon. Dates are announced when the trip is confirmed."
-    },
-    {
-      "id": "austria",
-      "name": "Austria",
-      "category": "ski",
-      "url": "/adventures/austria",
-      "location": "Austrian Alps",
-      "tba": "Coming soon. Dates are announced when the trip is confirmed."
-    },
-    {
-      "id": "switzerland",
-      "name": "Switzerland",
-      "category": "ski",
-      "url": "/adventures/switzerland",
-      "location": "Swiss Alps",
-      "tba": "Coming soon. Dates are announced when the trip is confirmed."
-    },
-    {
-      "id": "tofino-2027",
-      "name": "Tofino 2027",
-      "category": "surf",
-      "url": "/adventures/tofino-2027",
-      "location": "Tofino, BC, Canada"
-    },
-    {
-      "id": "sri-lanka-surf-2028",
-      "name": "Sri Lanka surf 2028",
-      "category": "surf",
-      "url": "/adventures/sri-lanka-surf-2028",
-      "location": "Sri Lanka"
-    },
-    {
-      "id": "custom",
-      "name": "Custom travel adventures",
-      "category": "custom",
-      "url": "/custom-travel-adventures",
-      "location": "Private groups",
-      "tba": "Private and large-group trips run on your dates. Get in touch for a flat-rate quote."
-    },
-    {
-      "id": "london",
-      "name": "London hiking",
-      "category": "daily",
-      "url": "/daily-adventures/london",
-      "location": "London, UK",
-      "tba": "Our 2027 and 2028 daily adventures calendar is coming soon."
-    },
-    {
-      "id": "vancouver-hiking",
-      "name": "Vancouver hiking",
-      "category": "daily",
-      "url": "/daily-adventures/vancouver-hiking",
-      "location": "Vancouver, BC, Canada",
-      "tba": "Our 2027 and 2028 daily adventures calendar is coming soon."
-    },
-    {
-      "id": "vancouver-biking",
-      "name": "Vancouver biking",
-      "category": "daily",
-      "url": "/daily-adventures/vancouver-biking",
-      "location": "Vancouver, BC, Canada",
-      "tba": "Our 2027 and 2028 daily adventures calendar is coming soon."
-    }
-  ],
-  "events": [
-    {
-      "id": "tofino-2027-onsale",
-      "activity": "tofino-2027",
-      "type": "onsale",
-      "title": "Tofino 2027 goes on sale",
-      "start": "2027-04-01"
-    },
-    {
-      "id": "whistler-2028-onsale",
-      "activity": "whistler-2028",
-      "type": "onsale",
-      "title": "Whistler 2028 goes on sale",
-      "start": "2027-05-01"
-    },
-    {
-      "id": "sri-lanka-surf-2028-onsale",
-      "activity": "sri-lanka-surf-2028",
-      "type": "onsale",
-      "title": "Sri Lanka surf 2028 goes on sale",
-      "start": "2027-07-01"
-    },
-    {
-      "id": "hokkaido-onsale",
-      "activity": "hokkaido",
-      "type": "onsale",
-      "title": "Hokkaido goes on sale",
-      "start": "2027-07",
-      "precision": "month"
-    },
-    {
-      "id": "tofino-2027-jul",
-      "activity": "tofino-2027",
-      "type": "trip",
-      "title": "Tofino 2027 · July departure",
-      "start": "2027-07-10",
-      "end": "2027-07-17"
-    },
-    {
-      "id": "tofino-2027-sep",
-      "activity": "tofino-2027",
-      "type": "trip",
-      "title": "Tofino 2027 · September departure",
-      "start": "2027-09-11",
-      "end": "2027-09-18"
-    },
-    {
-      "id": "whistler-2028-trip",
-      "activity": "whistler-2028",
-      "type": "trip",
-      "title": "Whistler 2028",
-      "start": "2028-01-10",
-      "end": "2028-01-19"
-    },
-    {
-      "id": "sri-lanka-surf-2028-trip",
-      "activity": "sri-lanka-surf-2028",
-      "type": "trip",
-      "title": "Sri Lanka surf 2028",
-      "start": "2028-01-22",
-      "end": "2028-02-02"
-    },
-    {
-      "id": "hokkaido-trip",
-      "activity": "hokkaido",
-      "type": "trip",
-      "title": "Hokkaido, Japan",
-      "start": "2028-02-05",
-      "end": "2028-02-15"
-    }
-  ]
+ "updated": "2026-12-20",
+ "activities": [
+  {
+   "id": "whistler-2028",
+   "name": "Whistler 2028",
+   "category": "ski",
+   "url": "/adventures/whistler-2028",
+   "location": "Whistler, BC, Canada"
+  },
+  {
+   "id": "hokkaido",
+   "name": "Hokkaido, Japan",
+   "category": "ski",
+   "url": "/adventures/hokkaido",
+   "location": "Sapporo & Niseko, Japan"
+  },
+  {
+   "id": "canada",
+   "name": "Banff",
+   "category": "ski",
+   "url": "/adventures/canada",
+   "location": "Banff, AB, Canada",
+   "tba": "Dates are announced when the trip is confirmed."
+  },
+  {
+   "id": "hakuba",
+   "name": "Hakuba, Japan",
+   "category": "ski",
+   "url": "/adventures/hakuba",
+   "location": "Hakuba, Japan",
+   "tba": "Dates are announced when the trip is confirmed."
+  },
+  {
+   "id": "france",
+   "name": "France",
+   "category": "ski",
+   "url": "/adventures/france",
+   "location": "French Alps",
+   "tba": "Coming soon. Dates are announced when the trip is confirmed."
+  },
+  {
+   "id": "austria",
+   "name": "Austria",
+   "category": "ski",
+   "url": "/adventures/austria",
+   "location": "Austrian Alps",
+   "tba": "Coming soon. Dates are announced when the trip is confirmed."
+  },
+  {
+   "id": "switzerland",
+   "name": "Switzerland",
+   "category": "ski",
+   "url": "/adventures/switzerland",
+   "location": "Swiss Alps",
+   "tba": "Coming soon. Dates are announced when the trip is confirmed."
+  },
+  {
+   "id": "tofino-2027",
+   "name": "Tofino 2027",
+   "category": "surf",
+   "url": "/adventures/tofino-2027",
+   "location": "Tofino, BC, Canada"
+  },
+  {
+   "id": "sri-lanka-surf-2028",
+   "name": "Sri Lanka surf 2028",
+   "category": "surf",
+   "url": "/adventures/sri-lanka-surf-2028",
+   "location": "Sri Lanka"
+  },
+  {
+   "id": "custom",
+   "name": "Custom travel adventures",
+   "category": "custom",
+   "url": "/custom-travel-adventures",
+   "location": "Private groups",
+   "tba": "Private and large-group trips run on your dates. Get in touch for a flat-rate quote."
+  },
+  {
+   "id": "london",
+   "name": "London hiking",
+   "category": "daily",
+   "url": "/daily-adventures/london",
+   "location": "London, UK",
+   "tba": "Our 2027 and 2028 daily adventures calendar is coming soon."
+  },
+  {
+   "id": "vancouver-hiking",
+   "name": "Vancouver hiking",
+   "category": "daily",
+   "url": "/daily-adventures/vancouver-hiking",
+   "location": "Vancouver, BC, Canada",
+   "tba": "Our 2027 and 2028 daily adventures calendar is coming soon."
+  },
+  {
+   "id": "vancouver-biking",
+   "name": "Vancouver biking",
+   "category": "daily",
+   "url": "/daily-adventures/vancouver-biking",
+   "location": "Vancouver, BC, Canada",
+   "tba": "Our 2027 and 2028 daily adventures calendar is coming soon."
+  },
+  {
+   "id": "galloping-goose",
+   "name": "Galloping Goose island bike day",
+   "category": "daily",
+   "url": "/daily-adventures/galloping-goose",
+   "location": "West End, Vancouver to Victoria, BC"
+  }
+ ],
+ "events": [
+  {
+   "id": "tofino-2027-onsale",
+   "activity": "tofino-2027",
+   "type": "onsale",
+   "title": "Tofino 2027 goes on sale",
+   "start": "2027-04-01"
+  },
+  {
+   "id": "whistler-2028-onsale",
+   "activity": "whistler-2028",
+   "type": "onsale",
+   "title": "Whistler 2028 goes on sale",
+   "start": "2027-05-01"
+  },
+  {
+   "id": "sri-lanka-surf-2028-onsale",
+   "activity": "sri-lanka-surf-2028",
+   "type": "onsale",
+   "title": "Sri Lanka surf 2028 goes on sale",
+   "start": "2027-07-01"
+  },
+  {
+   "id": "hokkaido-onsale",
+   "activity": "hokkaido",
+   "type": "onsale",
+   "title": "Hokkaido goes on sale",
+   "start": "2027-07",
+   "precision": "month"
+  },
+  {
+   "id": "tofino-2027-jul",
+   "activity": "tofino-2027",
+   "type": "trip",
+   "title": "Tofino 2027 · July departure",
+   "start": "2027-07-10",
+   "end": "2027-07-17"
+  },
+  {
+   "id": "tofino-2027-sep",
+   "activity": "tofino-2027",
+   "type": "trip",
+   "title": "Tofino 2027 · September departure",
+   "start": "2027-09-11",
+   "end": "2027-09-18"
+  },
+  {
+   "id": "whistler-2028-trip",
+   "activity": "whistler-2028",
+   "type": "trip",
+   "title": "Whistler 2028",
+   "start": "2028-01-10",
+   "end": "2028-01-19"
+  },
+  {
+   "id": "sri-lanka-surf-2028-trip",
+   "activity": "sri-lanka-surf-2028",
+   "type": "trip",
+   "title": "Sri Lanka surf 2028",
+   "start": "2028-01-22",
+   "end": "2028-02-02"
+  },
+  {
+   "id": "hokkaido-trip",
+   "activity": "hokkaido",
+   "type": "trip",
+   "title": "Hokkaido, Japan",
+   "start": "2028-02-05",
+   "end": "2028-02-15"
+  },
+  {
+   "id": "galloping-goose-onsale",
+   "activity": "galloping-goose",
+   "type": "onsale",
+   "title": "Galloping Goose island bike days go on sale",
+   "start": "2027-03-01"
+  },
+  {
+   "id": "galloping-goose-jun",
+   "activity": "galloping-goose",
+   "type": "trip",
+   "title": "Galloping Goose island bike day",
+   "start": "2027-06-19"
+  },
+  {
+   "id": "galloping-goose-jul",
+   "activity": "galloping-goose",
+   "type": "trip",
+   "title": "Galloping Goose island bike day",
+   "start": "2027-07-10"
+  },
+  {
+   "id": "galloping-goose-aug",
+   "activity": "galloping-goose",
+   "type": "trip",
+   "title": "Galloping Goose island bike day",
+   "start": "2027-08-21"
+  },
+  {
+   "id": "galloping-goose-sep",
+   "activity": "galloping-goose",
+   "type": "trip",
+   "title": "Galloping Goose island bike day",
+   "start": "2027-09-11"
+  }
+ ]
 }

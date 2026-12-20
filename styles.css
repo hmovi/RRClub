@@ -962,3 +962,31 @@ body.home .section:not(.bg-snow):not(.bg-ink):not(.hero) + .section-tight{paddin
 .wx-tick-txt span{font:500 .66rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:rgba(31,31,31,.62);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:1180px){.wx-tick{position:static;margin:0 0 1.6rem;width:max-content;max-width:100%}}
 @media (prefers-reduced-motion:reduce){.wx-tick-slot{transition:none}.wx-tick-live i{animation:none}}
+
+/* Galloping Goose island day */
+.gg-facts .fact{font-size:.95rem}
+.gg-dates{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:.6rem}
+.gg-dates li{display:flex;flex-direction:column;gap:.15rem;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.gg-dates b{font-size:1.1rem}
+.gg-dates span{font-size:.9rem;color:rgba(31,31,31,.65)}
+.gg-small{margin-top:1.2rem;font-size:.95rem;color:rgba(31,31,31,.72)}
+.gg-map{height:clamp(360px,60vh,560px);border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#e8eef0;z-index:0}
+.gg-legend{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:1rem;font-size:.9rem;font-weight:600}
+.gg-legend span{display:flex;align-items:center;gap:.5rem}
+.gg-legend i{display:inline-block;width:28px;height:0;border-top:4px dashed #7d7d7d}
+.gg-legend i.l-ferry{border-top:4px dotted #3a86c8}
+.gg-legend i.l-bike{border-top:6px solid var(--sand)}
+.gg-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:20px}
+.gg-table{width:100%;border-collapse:collapse;font-size:.96rem;min-width:560px}
+.gg-table th,.gg-table td{text-align:left;padding:.85rem 1.1rem;border-bottom:1px solid var(--line)}
+.gg-table th{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;background:var(--snow)}
+.gg-table tr:last-child td{border-bottom:0}
+.gg-table .gg-total td{font-weight:700;background:var(--mist)}
+.gg-timeline{list-style:none;margin:0;padding:0;display:grid;gap:0;border-left:2px solid var(--sand);margin-left:.4rem}
+.gg-timeline li{display:grid;grid-template-columns:110px 1fr;gap:1rem;padding:1rem 0 1rem 1.4rem;position:relative}
+.gg-timeline li::before{content:"";position:absolute;left:-8px;top:1.35rem;width:14px;height:14px;background:var(--mist);box-shadow:3px 3px 0 var(--sand)}
+.gg-timeline time{font-weight:700;font-size:.95rem}
+.gg-timeline p{margin-top:.25rem;font-size:.95rem;color:rgba(31,31,31,.72)}
+.gg-ticks-top{margin-top:4.6rem}
+@media (max-width:900px){.gg-ticks-top{margin-top:0}.gg-timeline li{grid-template-columns:1fr;gap:.2rem}}
+@media (max-width:640px){.gg-table{min-width:0;font-size:.9rem}.gg-table th:nth-child(2),.gg-table td:nth-child(2){display:none}.gg-table th,.gg-table td{padding:.75rem .7rem}}

@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Restless & Reckless Adventure Club//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:R&R · Galloping Goose island bike day
+X-WR-TIMEZONE:America/Vancouver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:galloping-goose-onsale@restlessreckless.com
+DTSTAMP:20261220T184838Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Galloping Goose island bike days go on sale
+LOCATION:West End\, Vancouver to Victoria\, BC
+DESCRIPTION:Galloping Goose island bike day with The Restless & Reckless 
+ Adventure Club. Details: https://www.restlessreckless.com/daily-adventur
+ es/galloping-goose
+URL:https://www.restlessreckless.com/daily-adventures/galloping-goose
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:galloping-goose-jun@restlessreckless.com
+DTSTAMP:20261220T184838Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Galloping Goose island bike day
+LOCATION:West End\, Vancouver to Victoria\, BC
+DESCRIPTION:Galloping Goose island bike day with The Restless & Reckless 
+ Adventure Club. Details: https://www.restlessreckless.com/daily-adventur
+ es/galloping-goose
+URL:https://www.restlessreckless.com/daily-adventures/galloping-goose
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:galloping-goose-jul@restlessreckless.com
+DTSTAMP:20261220T184838Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Galloping Goose island bike day
+LOCATION:West End\, Vancouver to Victoria\, BC
+DESCRIPTION:Galloping Goose island bike day with The Restless & Reckless 
+ Adventure Club. Details: https://www.restlessreckless.com/daily-adventur
+ es/galloping-goose
+URL:https://www.restlessreckless.com/daily-adventures/galloping-goose
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:galloping-goose-aug@restlessreckless.com
+DTSTAMP:20261220T184838Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Galloping Goose island bike day
+LOCATION:West End\, Vancouver to Victoria\, BC
+DESCRIPTION:Galloping Goose island bike day with The Restless & Reckless 
+ Adventure Club. Details: https://www.restlessreckless.com/daily-adventur
+ es/galloping-goose
+URL:https://www.restlessreckless.com/daily-adventures/galloping-goose
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:galloping-goose-sep@restlessreckless.com
+DTSTAMP:20261220T184838Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Galloping Goose island bike day
+LOCATION:West End\, Vancouver to Victoria\, BC
+DESCRIPTION:Galloping Goose island bike day with The Restless & Reckless 
+ Adventure Club. Details: https://www.restlessreckless.com/daily-adventur
+ es/galloping-goose
+URL:https://www.restlessreckless.com/daily-adventures/galloping-goose
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
