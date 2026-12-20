@@ -3,72 +3,89 @@ VERSION:2.0
 PRODID:-//Restless & Reckless Adventure Club//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:R&R · Galloping Goose island bike day
+X-WR-CALNAME:R&R · Galloping Goose full trail day
 X-WR-TIMEZONE:America/Vancouver
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Vancouver
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:galloping-goose-onsale@restlessreckless.com
-DTSTAMP:20261220T191746Z
+DTSTAMP:20261220T193309Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-SUMMARY:Galloping Goose island bike days go on sale
-LOCATION:Scott Road Station\, Surrey to Victoria\, BC
-DESCRIPTION:Galloping Goose island bike day with The Restless & Reckless 
- Adventure Club. Details: https://www.restlessreckless.com/daily-adventur
- es/galloping-goose
+SUMMARY:Galloping Goose full trail days go on sale
+LOCATION:Tsawwassen or Swartz Bay ferry terminal\, BC
+DESCRIPTION:Galloping Goose full trail day with The Restless & Reckless A
+ dventure Club. Details: https://www.restlessreckless.com/daily-adventure
+ s/galloping-goose
 URL:https://www.restlessreckless.com/daily-adventures/galloping-goose
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:galloping-goose-jun@restlessreckless.com
-DTSTAMP:20261220T191746Z
-DTSTART;VALUE=DATE:20270619
-DTEND;VALUE=DATE:20270620
-SUMMARY:Galloping Goose island bike day
-LOCATION:Scott Road Station\, Surrey to Victoria\, BC
-DESCRIPTION:Galloping Goose island bike day with The Restless & Reckless 
- Adventure Club. Details: https://www.restlessreckless.com/daily-adventur
- es/galloping-goose
+DTSTAMP:20261220T193309Z
+DTSTART;TZID=America/Vancouver:20270619T063000
+DTEND;TZID=America/Vancouver:20270619T223500
+SUMMARY:Galloping Goose full trail day
+LOCATION:Tsawwassen or Swartz Bay ferry terminal\, BC
+DESCRIPTION:Galloping Goose full trail day with The Restless & Reckless A
+ dventure Club. Details: https://www.restlessreckless.com/daily-adventure
+ s/galloping-goose
 URL:https://www.restlessreckless.com/daily-adventures/galloping-goose
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:galloping-goose-jul@restlessreckless.com
-DTSTAMP:20261220T191746Z
-DTSTART;VALUE=DATE:20270710
-DTEND;VALUE=DATE:20270711
-SUMMARY:Galloping Goose island bike day
-LOCATION:Scott Road Station\, Surrey to Victoria\, BC
-DESCRIPTION:Galloping Goose island bike day with The Restless & Reckless 
- Adventure Club. Details: https://www.restlessreckless.com/daily-adventur
- es/galloping-goose
+DTSTAMP:20261220T193309Z
+DTSTART;TZID=America/Vancouver:20270710T063000
+DTEND;TZID=America/Vancouver:20270710T223500
+SUMMARY:Galloping Goose full trail day
+LOCATION:Tsawwassen or Swartz Bay ferry terminal\, BC
+DESCRIPTION:Galloping Goose full trail day with The Restless & Reckless A
+ dventure Club. Details: https://www.restlessreckless.com/daily-adventure
+ s/galloping-goose
 URL:https://www.restlessreckless.com/daily-adventures/galloping-goose
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:galloping-goose-aug@restlessreckless.com
-DTSTAMP:20261220T191746Z
-DTSTART;VALUE=DATE:20270821
-DTEND;VALUE=DATE:20270822
-SUMMARY:Galloping Goose island bike day
-LOCATION:Scott Road Station\, Surrey to Victoria\, BC
-DESCRIPTION:Galloping Goose island bike day with The Restless & Reckless 
- Adventure Club. Details: https://www.restlessreckless.com/daily-adventur
- es/galloping-goose
+DTSTAMP:20261220T193309Z
+DTSTART;TZID=America/Vancouver:20270821T063000
+DTEND;TZID=America/Vancouver:20270821T223500
+SUMMARY:Galloping Goose full trail day
+LOCATION:Tsawwassen or Swartz Bay ferry terminal\, BC
+DESCRIPTION:Galloping Goose full trail day with The Restless & Reckless A
+ dventure Club. Details: https://www.restlessreckless.com/daily-adventure
+ s/galloping-goose
 URL:https://www.restlessreckless.com/daily-adventures/galloping-goose
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:galloping-goose-sep@restlessreckless.com
-DTSTAMP:20261220T191746Z
-DTSTART;VALUE=DATE:20270911
-DTEND;VALUE=DATE:20270912
-SUMMARY:Galloping Goose island bike day
-LOCATION:Scott Road Station\, Surrey to Victoria\, BC
-DESCRIPTION:Galloping Goose island bike day with The Restless & Reckless 
- Adventure Club. Details: https://www.restlessreckless.com/daily-adventur
- es/galloping-goose
+DTSTAMP:20261220T193309Z
+DTSTART;TZID=America/Vancouver:20270911T063000
+DTEND;TZID=America/Vancouver:20270911T223500
+SUMMARY:Galloping Goose full trail day
+LOCATION:Tsawwassen or Swartz Bay ferry terminal\, BC
+DESCRIPTION:Galloping Goose full trail day with The Restless & Reckless A
+ dventure Club. Details: https://www.restlessreckless.com/daily-adventure
+ s/galloping-goose
 URL:https://www.restlessreckless.com/daily-adventures/galloping-goose
 TRANSP:TRANSPARENT
 END:VEVENT

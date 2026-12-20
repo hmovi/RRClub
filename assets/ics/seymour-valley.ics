@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Restless & Reckless Adventure Club//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:R&R · Seymour Valley bike day
+X-WR-TIMEZONE:America/Vancouver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Vancouver
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:seymour-valley-onsale@restlessreckless.com
+DTSTAMP:20261220T193309Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Seymour Valley bike days go on sale
+LOCATION:West End\, Vancouver to Lower Seymour Conservation Reserve\, Nor
+ th Vancouver
+DESCRIPTION:Seymour Valley bike day with The Restless & Reckless Adventur
+ e Club. Details: https://www.restlessreckless.com/daily-adventures/seymo
+ ur-valley
+URL:https://www.restlessreckless.com/daily-adventures/seymour-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seymour-valley-jun@restlessreckless.com
+DTSTAMP:20261220T193309Z
+DTSTART;TZID=America/Vancouver:20270612T090000
+DTEND;TZID=America/Vancouver:20270612T153000
+SUMMARY:Seymour Valley bike day
+LOCATION:West End\, Vancouver to Lower Seymour Conservation Reserve\, Nor
+ th Vancouver
+DESCRIPTION:Seymour Valley bike day with The Restless & Reckless Adventur
+ e Club. Details: https://www.restlessreckless.com/daily-adventures/seymo
+ ur-valley
+URL:https://www.restlessreckless.com/daily-adventures/seymour-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seymour-valley-jul@restlessreckless.com
+DTSTAMP:20261220T193309Z
+DTSTART;TZID=America/Vancouver:20270724T090000
+DTEND;TZID=America/Vancouver:20270724T153000
+SUMMARY:Seymour Valley bike day
+LOCATION:West End\, Vancouver to Lower Seymour Conservation Reserve\, Nor
+ th Vancouver
+DESCRIPTION:Seymour Valley bike day with The Restless & Reckless Adventur
+ e Club. Details: https://www.restlessreckless.com/daily-adventures/seymo
+ ur-valley
+URL:https://www.restlessreckless.com/daily-adventures/seymour-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seymour-valley-aug@restlessreckless.com
+DTSTAMP:20261220T193309Z
+DTSTART;TZID=America/Vancouver:20270814T090000
+DTEND;TZID=America/Vancouver:20270814T153000
+SUMMARY:Seymour Valley bike day
+LOCATION:West End\, Vancouver to Lower Seymour Conservation Reserve\, Nor
+ th Vancouver
+DESCRIPTION:Seymour Valley bike day with The Restless & Reckless Adventur
+ e Club. Details: https://www.restlessreckless.com/daily-adventures/seymo
+ ur-valley
+URL:https://www.restlessreckless.com/daily-adventures/seymour-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seymour-valley-sep@restlessreckless.com
+DTSTAMP:20261220T193309Z
+DTSTART;TZID=America/Vancouver:20270918T090000
+DTEND;TZID=America/Vancouver:20270918T153000
+SUMMARY:Seymour Valley bike day
+LOCATION:West End\, Vancouver to Lower Seymour Conservation Reserve\, Nor
+ th Vancouver
+DESCRIPTION:Seymour Valley bike day with The Restless & Reckless Adventur
+ e Club. Details: https://www.restlessreckless.com/daily-adventures/seymo
+ ur-valley
+URL:https://www.restlessreckless.com/daily-adventures/seymour-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

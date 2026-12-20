@@ -993,3 +993,15 @@ body.home .section:not(.bg-snow):not(.bg-ink):not(.hero) + .section-tight{paddin
 .gg-two{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
 .rrc-more{margin-top:.8rem;font-size:.88rem;color:rgba(31,31,31,.7)}
 .rrc-more a{font-weight:600}
+.rrc-chip .rrc-t{font-weight:700}
+.rrc-series .rrc-when{font-weight:600}
+.gg-details{margin-top:1.6rem}
+.gg-details summary{cursor:pointer;font-weight:600;padding:.9rem 0;list-style-position:inside}
+.gg-details[open] summary{margin-bottom:.6rem}
+.gg-plan td{white-space:normal}
+.gg-plan td a{font-weight:600}
+@media(max-width:640px){.gg-plan tr{display:block;padding:.6rem 0}.gg-plan td{display:block;border:0;padding:.2rem 1rem}}
+@media(max-width:640px){.gg-table.gg-plan td:nth-child(2){display:block}}
+@media(max-width:640px){.gg-keep th:nth-child(2),.gg-keep td:nth-child(2){display:table-cell}.gg-keep th:nth-child(5),.gg-keep td:nth-child(5){display:none}}
+.rrc-onsale .rrc-where a{text-decoration:underline;text-underline-offset:2px}
+@media(min-width:900px){.trip-cards.two-up{grid-template-columns:repeat(2,1fr)}}

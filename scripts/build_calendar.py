@@ -22,15 +22,23 @@ def vevent(e):
     s = datetime.date.fromisoformat(e["start"])
     end = datetime.date.fromisoformat(e.get("end", e["start"])) + datetime.timedelta(days=1)
     desc = f'{a["name"]} with The Restless & Reckless Adventure Club. Details: {BASE}{a["url"]}'
-    L = ["BEGIN:VEVENT", f'UID:{e["id"]}@restlessreckless.com', f"DTSTAMP:{stamp}",
-         f'DTSTART;VALUE=DATE:{s:%Y%m%d}', f'DTEND;VALUE=DATE:{end:%Y%m%d}',
+    if e.get("time"):
+        t0 = e["time"].replace(":", "") + "00"; t1 = (e.get("endTime") or e["time"]).replace(":", "") + "00"
+        when = [f'DTSTART;TZID=America/Vancouver:{s:%Y%m%d}T{t0}', f'DTEND;TZID=America/Vancouver:{datetime.date.fromisoformat(e.get("end", e["start"])):%Y%m%d}T{t1}']
+    else:
+        when = [f'DTSTART;VALUE=DATE:{s:%Y%m%d}', f'DTEND;VALUE=DATE:{end:%Y%m%d}']
+    L = ["BEGIN:VEVENT", f'UID:{e["id"]}@restlessreckless.com', f"DTSTAMP:{stamp}"] + when + [
          f'SUMMARY:{esc(e["title"])}', f'LOCATION:{esc(a["location"])}', f'DESCRIPTION:{esc(desc)}',
          f'URL:{BASE}{a["url"]}', "TRANSP:TRANSPARENT", "END:VEVENT"]
     return "\r\n".join(fold(x) for x in L)
 def cal(name, events):
     head = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Restless & Reckless Adventure Club//Calendar//EN",
             "CALSCALE:GREGORIAN", "METHOD:PUBLISH", f"X-WR-CALNAME:{esc(name)}", "X-WR-TIMEZONE:America/Vancouver",
-            "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
+            "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H",
+            "BEGIN:VTIMEZONE", "TZID:America/Vancouver",
+            "BEGIN:DAYLIGHT", "TZOFFSETFROM:-0800", "TZOFFSETTO:-0700", "TZNAME:PDT", "DTSTART:19700308T020000", "RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU", "END:DAYLIGHT",
+            "BEGIN:STANDARD", "TZOFFSETFROM:-0700", "TZOFFSETTO:-0800", "TZNAME:PST", "DTSTART:19701101T020000", "RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU", "END:STANDARD",
+            "END:VTIMEZONE"]
     body = [v for v in (vevent(e) for e in events) if v]
     return "\r\n".join([fold(x) for x in head] + body + ["END:VCALENDAR"]) + "\r\n"
 open(os.path.join(ROOT, "calendar.ics"), "w", newline="").write(cal("R&R Adventure Club", data["events"]))

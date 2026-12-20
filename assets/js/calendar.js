@@ -1,18 +1,20 @@
 /* R&R Adventure Club calendar. One data file (/assets/data/events.json) feeds every calendar on the site.
-   Markup: <div class="rrc" data-filter="all|ski|surf|daily|custom|trips|<activity-id>[,…]" data-mode="full|compact" data-controls="1"></div> */
+   Markup: <div class="rrc" data-filter="all|ski|surf|daily|custom|trips|<activity-id>[,…]" data-mode="full|compact" data-controls="1" data-limit="6" data-series="expand"></div>
+   Events may carry time/endTime (HH:MM, Vancouver time). Activities with a "series" label (weekly rides) show as one line in lists unless data-series="expand". */
 (function(){
   'use strict';
-  var DATA_URL='/assets/data/events.json?v=1', BASE='https://www.restlessreckless.com';
+  var DATA_URL='/assets/data/events.json?v=2', BASE='https://www.restlessreckless.com';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
-  var DOW=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  var DOW=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
   var CAT={ski:'Ski & snowboard',surf:'Surf & bike',daily:'Daily adventures',custom:'Private trips'};
   function d(s){var p=s.split('-').map(Number);return new Date(p[0],(p[1]||1)-1,p[2]||1);}
   function key(dt){return dt.getFullYear()*10000+(dt.getMonth()+1)*100+dt.getDate();}
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function hm(t){if(!t)return '';var p=t.split(':').map(Number),h=p[0]%12||12;return h+(p[1]?':'+(p[1]<10?'0':'')+p[1]:'')+(p[0]<12?' am':' pm');}
   function fmt(e){
     if(e.precision==='month'){var m=d(e.start);return MONTHS[m.getMonth()]+' '+m.getFullYear()+' · exact date TBC';}
     var s=d(e.start),t=e.end?d(e.end):s,sm=MONTHS[s.getMonth()].slice(0,3),tm=MONTHS[t.getMonth()].slice(0,3);
-    if(!e.end||key(s)===key(t))return sm+' '+s.getDate()+', '+s.getFullYear();
+    if(!e.end||key(s)===key(t))return WD[s.getDay()]+', '+sm+' '+s.getDate()+', '+s.getFullYear()+(e.time?' · '+hm(e.time)+(e.endTime?'–'+hm(e.endTime):''):'');
     if(s.getFullYear()!==t.getFullYear())return sm+' '+s.getDate()+', '+s.getFullYear()+' – '+tm+' '+t.getDate()+', '+t.getFullYear();
     if(sm===tm)return sm+' '+s.getDate()+'–'+t.getDate()+', '+s.getFullYear();
     return sm+' '+s.getDate()+' – '+tm+' '+t.getDate()+', '+s.getFullYear();
@@ -26,7 +28,7 @@
 
   function build(root,data){
     var acts={};data.activities.forEach(function(a){acts[a.id]=a;});
-    var limit=parseInt(root.getAttribute('data-limit'),10)||0;var filter=root.getAttribute('data-filter')||'all',mode=root.getAttribute('data-mode')||'full',controls=root.getAttribute('data-controls')==='1';
+    var limit=parseInt(root.getAttribute('data-limit'),10)||0,expand=root.getAttribute('data-series')==='expand';var filter=root.getAttribute('data-filter')||'all',mode=root.getAttribute('data-mode')||'full',controls=root.getAttribute('data-controls')==='1';
     var single=filter.indexOf(',')<0&&acts[filter]?acts[filter]:null;
     var today=new Date();today=new Date(today.getFullYear(),today.getMonth(),today.getDate());
     var state={cat:'all'};
@@ -39,7 +41,27 @@
     var webcal='webcal://www.restlessreckless.com'+feed;
     var gcal='https://calendar.google.com/calendar/r?cid='+encodeURIComponent(webcal);
 
-    function item(e){var a=acts[e.activity];
+    function grouped(list){var out0=[],sale={};
+      list.forEach(function(e){if(e.type==='onsale'){var k=e.start;if(sale[k]){sale[k].group.push(e);return;}sale[k]={onsaleGroup:true,start:e.start,group:[e]};out0.push(sale[k]);}else out0.push(e);});
+      list=out0.map(function(x){return x.onsaleGroup&&x.group.length===1?x.group[0]:x;});
+      if(expand)return list;var seen={},out=[];
+      list.forEach(function(e){if(e.onsaleGroup){out.push(e);return;}var a=acts[e.activity];
+        if(a.series&&e.type==='trip'){if(seen[a.id])return;var all=list.filter(function(x){return x.activity===a.id&&x.type==='trip';});
+          seen[a.id]=1;out.push({series:true,activity:a.id,first:all[0],last:all[all.length-1],count:all.length,start:all[0].start});}
+        else out.push(e);});
+      return out;}
+    function seriesItem(g){var a=acts[g.activity],f=d(g.first.start),l=d(g.last.start);
+      var range=MONTHS[f.getMonth()].slice(0,3)+' '+f.getDate()+' – '+MONTHS[l.getMonth()].slice(0,3)+' '+l.getDate()+', '+l.getFullYear();
+      return '<li class="rrc-item rrc-'+a.category+' rrc-series"><span class="rrc-dot" aria-hidden="true"></span><div class="rrc-item-body">'+
+        '<span class="rrc-when">'+esc(a.series)+' · '+esc(range)+'</span><a class="rrc-title" href="'+esc(a.url)+'">'+esc(a.name)+'</a>'+
+        '<span class="rrc-where">'+g.count+' dates · next '+esc(fmt(g.first))+'</span></div>'+
+        '<a class="rrc-add" href="/assets/ics/'+esc(a.id)+'.ics" download aria-label="Add all '+esc(a.name)+' dates to your calendar">+ Add all</a></li>';}
+    function saleItem(g){var names=g.group.map(function(e){return acts[e.activity].name;}),a=acts[g.group[0].activity];
+      var txt=names.length>2?names.slice(0,-1).join(', ')+' and '+names[names.length-1]:names.join(' and ');
+      return '<li class="rrc-item rrc-'+a.category+' rrc-onsale"><span class="rrc-dot" aria-hidden="true"></span><div class="rrc-item-body">'+
+        '<span class="rrc-when">'+esc(fmt(g.group[0]))+'</span><span class="rrc-title">Tickets on sale</span>'+
+        '<span class="rrc-where">'+g.group.map(function(e){var x=acts[e.activity];return '<a href="'+esc(x.url)+'">'+esc(x.name)+'</a>';}).join(' · ')+'</span></div></li>';}
+    function item(e){if(e.series)return seriesItem(e);if(e.onsaleGroup)return saleItem(e);var a=acts[e.activity];
       return '<li class="rrc-item rrc-'+a.category+(e.type==='onsale'?' rrc-onsale':'')+'"><span class="rrc-dot" aria-hidden="true"></span><div class="rrc-item-body">'+
         '<span class="rrc-when">'+esc(fmt(e))+'</span><a class="rrc-title" href="'+esc(a.url)+'">'+esc(e.title)+'</a>'+
         '<span class="rrc-where">'+esc(e.type==='onsale'?'Tickets on sale':a.location)+' · '+esc(CAT[a.category])+'</span></div>'+
@@ -55,7 +77,7 @@
         var dt=new Date(y,m,n),k=key(dt),dow=(dt.getDay()+6)%7,chips='';
         list.forEach(function(e){if(e.precision==='month')return;var s=d(e.start),t=d(e.end||e.start);if(k<key(s)||k>key(t))return;
           var a=acts[e.activity],isStart=k===key(s),isEnd=k===key(t),label=(isStart||dow===0||n===1);
-          chips+='<a class="rrc-chip rrc-'+a.category+(e.type==='onsale'?' rrc-onsale':'')+(isStart?' rrc-s':'')+(isEnd?' rrc-e':'')+'" href="'+esc(a.url)+'" title="'+esc(e.title+' · '+fmt(e))+'">'+(label?'<span>'+esc(e.type==='onsale'?'On sale: '+a.name:e.title)+'</span>':'<span class="rrc-cont">&nbsp;</span>')+'</a>';});
+          chips+='<a class="rrc-chip rrc-'+a.category+(e.type==='onsale'?' rrc-onsale':'')+(isStart?' rrc-s':'')+(isEnd?' rrc-e':'')+'" href="'+esc(a.url)+'" title="'+esc(e.title+' · '+fmt(e))+'">'+(label?'<span>'+(e.time&&e.type==='trip'?'<b class="rrc-t">'+esc(hm(e.time))+'</b> ':'')+esc(e.type==='onsale'?'On sale: '+a.name:e.title)+'</span>':'<span class="rrc-cont">&nbsp;</span>')+'</a>';});
         cells+='<div class="rrc-day'+(k===key(today)?' rrc-today':'')+(chips?' rrc-has':'')+'"><span class="rrc-num">'+n+'</span>'+chips+'</div>';
       }
       return '<div class="rrc-bar"><button type="button" class="rrc-nav" data-go="-1" aria-label="Previous month">‹</button><h3 class="rrc-month" aria-live="polite">'+MONTHS[m]+' '+y+'</h3><button type="button" class="rrc-nav" data-go="1" aria-label="Next month">›</button></div>'+
@@ -65,7 +87,7 @@
     function subscribe(){return '<div class="rrc-sub"><span>Sync '+(single?'this trip':'all our activities')+' to your calendar:</span>'+
       '<a href="'+gcal+'" target="_blank" rel="noopener">Google Calendar</a><a href="'+webcal+'">Apple / Outlook</a><a href="'+feed+'" download>Download .ics</a></div>';}
     function render(){
-      var up=upcoming(),html='';
+      var up=grouped(upcoming()),html='';
       if(mode==='compact'){
         html='<ul class="rrc-list">'+(up.slice(0,4).map(item).join('')||'<li class="rrc-none">New dates are announced soon.</li>')+'</ul>';
       }else{
@@ -73,7 +95,7 @@
           return '<button type="button" data-cat="'+c+'" aria-pressed="'+(state.cat===c)+'" class="rrc-f rrc-'+c+'">'+(c==='all'?'Everything':CAT[c])+'</button>';}).join('')+'</div>';
         var hasDated=evs().length>0;
         html+='<div class="rrc-wrap'+(hasDated?'':' rrc-nodates')+'">'+(hasDated?'<div class="rrc-cal">'+grid()+'</div>':'')+
-          '<div class="rrc-side">'+(up.length?'<p class="rrc-h">Coming up</p><ul class="rrc-list">'+(limit?up.slice(0,limit):up).map(item).join('')+'</ul>'+(limit&&up.length>limit?'<p class="rrc-more">Showing the next '+limit+' of '+up.length+' dates. Browse the months or see the <a href="/calendar">full calendar</a>.</p>':''):'')+tbaList()+'</div></div>'+subscribe();
+          '<div class="rrc-side">'+(up.length?'<p class="rrc-h">Coming up</p><ul class="rrc-list">'+(limit?up.slice(0,limit):up).map(item).join('')+'</ul>'+(limit&&up.length>limit?'<p class="rrc-more">Showing the next '+limit+' of '+up.length+'. Browse the months or see the <a href="/calendar">full calendar</a>.</p>':''):'')+tbaList()+'</div></div>'+subscribe();
       }
       root.innerHTML=html;
     }
