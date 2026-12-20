@@ -990,3 +990,6 @@ body.home .section:not(.bg-snow):not(.bg-ink):not(.hero) + .section-tight{paddin
 .gg-ticks-top{margin-top:4.6rem}
 @media (max-width:900px){.gg-ticks-top{margin-top:0}.gg-timeline li{grid-template-columns:1fr;gap:.2rem}}
 @media (max-width:640px){.gg-table{min-width:0;font-size:.9rem}.gg-table th:nth-child(2),.gg-table td:nth-child(2){display:none}.gg-table th,.gg-table td{padding:.75rem .7rem}}
+.gg-two{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.rrc-more{margin-top:.8rem;font-size:.88rem;color:rgba(31,31,31,.7)}
+.rrc-more a{font-weight:600}

@@ -26,7 +26,7 @@
 
   function build(root,data){
     var acts={};data.activities.forEach(function(a){acts[a.id]=a;});
-    var filter=root.getAttribute('data-filter')||'all',mode=root.getAttribute('data-mode')||'full',controls=root.getAttribute('data-controls')==='1';
+    var limit=parseInt(root.getAttribute('data-limit'),10)||0;var filter=root.getAttribute('data-filter')||'all',mode=root.getAttribute('data-mode')||'full',controls=root.getAttribute('data-controls')==='1';
     var single=filter.indexOf(',')<0&&acts[filter]?acts[filter]:null;
     var today=new Date();today=new Date(today.getFullYear(),today.getMonth(),today.getDate());
     var state={cat:'all'};
@@ -73,7 +73,7 @@
           return '<button type="button" data-cat="'+c+'" aria-pressed="'+(state.cat===c)+'" class="rrc-f rrc-'+c+'">'+(c==='all'?'Everything':CAT[c])+'</button>';}).join('')+'</div>';
         var hasDated=evs().length>0;
         html+='<div class="rrc-wrap'+(hasDated?'':' rrc-nodates')+'">'+(hasDated?'<div class="rrc-cal">'+grid()+'</div>':'')+
-          '<div class="rrc-side">'+(up.length?'<p class="rrc-h">Coming up</p><ul class="rrc-list">'+up.map(item).join('')+'</ul>':'')+tbaList()+'</div></div>'+subscribe();
+          '<div class="rrc-side">'+(up.length?'<p class="rrc-h">Coming up</p><ul class="rrc-list">'+(limit?up.slice(0,limit):up).map(item).join('')+'</ul>'+(limit&&up.length>limit?'<p class="rrc-more">Showing the next '+limit+' of '+up.length+' dates. Browse the months or see the <a href="/calendar">full calendar</a>.</p>':''):'')+tbaList()+'</div></div>'+subscribe();
       }
       root.innerHTML=html;
     }

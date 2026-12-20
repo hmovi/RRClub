@@ -107,6 +107,20 @@
    "category": "daily",
    "url": "/daily-adventures/galloping-goose",
    "location": "West End, Vancouver to Victoria, BC"
+  },
+  {
+   "id": "evening-rides",
+   "name": "Evening ride: Stanley Park to Spanish Banks",
+   "category": "daily",
+   "url": "/daily-adventures/city-rides#evening",
+   "location": "West End, Vancouver"
+  },
+  {
+   "id": "sunday-rides",
+   "name": "Sunday ride: Iona Jetty or Steveston",
+   "category": "daily",
+   "url": "/daily-adventures/city-rides#sunday",
+   "location": "West End, Vancouver to Richmond"
   }
  ],
  "events": [
@@ -213,6 +227,468 @@
    "type": "trip",
    "title": "Galloping Goose island bike day",
    "start": "2027-09-11"
+  },
+  {
+   "id": "evening-rides-onsale",
+   "activity": "evening-rides",
+   "type": "onsale",
+   "title": "Evening rides go on sale",
+   "start": "2027-04-01"
+  },
+  {
+   "id": "sunday-rides-onsale",
+   "activity": "sunday-rides",
+   "type": "onsale",
+   "title": "Sunday rides go on sale",
+   "start": "2027-04-01"
+  },
+  {
+   "id": "evening-ride-2027-05-04",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-05-04"
+  },
+  {
+   "id": "evening-ride-2027-05-06",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-05-06"
+  },
+  {
+   "id": "evening-ride-2027-05-11",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-05-11"
+  },
+  {
+   "id": "evening-ride-2027-05-13",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-05-13"
+  },
+  {
+   "id": "evening-ride-2027-05-18",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-05-18"
+  },
+  {
+   "id": "evening-ride-2027-05-20",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-05-20"
+  },
+  {
+   "id": "evening-ride-2027-05-25",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-05-25"
+  },
+  {
+   "id": "evening-ride-2027-05-27",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-05-27"
+  },
+  {
+   "id": "evening-ride-2027-06-01",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-06-01"
+  },
+  {
+   "id": "evening-ride-2027-06-03",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-06-03"
+  },
+  {
+   "id": "evening-ride-2027-06-08",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-06-08"
+  },
+  {
+   "id": "evening-ride-2027-06-10",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-06-10"
+  },
+  {
+   "id": "evening-ride-2027-06-15",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-06-15"
+  },
+  {
+   "id": "evening-ride-2027-06-17",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-06-17"
+  },
+  {
+   "id": "evening-ride-2027-06-22",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-06-22"
+  },
+  {
+   "id": "evening-ride-2027-06-24",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-06-24"
+  },
+  {
+   "id": "evening-ride-2027-06-29",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-06-29"
+  },
+  {
+   "id": "evening-ride-2027-07-06",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-07-06"
+  },
+  {
+   "id": "evening-ride-2027-07-08",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-07-08"
+  },
+  {
+   "id": "evening-ride-2027-07-13",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-07-13"
+  },
+  {
+   "id": "evening-ride-2027-07-15",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-07-15"
+  },
+  {
+   "id": "evening-ride-2027-07-20",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-07-20"
+  },
+  {
+   "id": "evening-ride-2027-07-22",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-07-22"
+  },
+  {
+   "id": "evening-ride-2027-07-27",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-07-27"
+  },
+  {
+   "id": "evening-ride-2027-07-29",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-07-29"
+  },
+  {
+   "id": "evening-ride-2027-08-03",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-08-03"
+  },
+  {
+   "id": "evening-ride-2027-08-05",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-08-05"
+  },
+  {
+   "id": "evening-ride-2027-08-10",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-08-10"
+  },
+  {
+   "id": "evening-ride-2027-08-12",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-08-12"
+  },
+  {
+   "id": "evening-ride-2027-08-17",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-08-17"
+  },
+  {
+   "id": "evening-ride-2027-08-19",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-08-19"
+  },
+  {
+   "id": "evening-ride-2027-08-24",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-08-24"
+  },
+  {
+   "id": "evening-ride-2027-08-26",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-08-26"
+  },
+  {
+   "id": "evening-ride-2027-08-31",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-08-31"
+  },
+  {
+   "id": "evening-ride-2027-09-02",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-09-02"
+  },
+  {
+   "id": "evening-ride-2027-09-07",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-09-07"
+  },
+  {
+   "id": "evening-ride-2027-09-09",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-09-09"
+  },
+  {
+   "id": "evening-ride-2027-09-14",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-09-14"
+  },
+  {
+   "id": "evening-ride-2027-09-16",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-09-16"
+  },
+  {
+   "id": "evening-ride-2027-09-21",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-09-21"
+  },
+  {
+   "id": "evening-ride-2027-09-23",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-09-23"
+  },
+  {
+   "id": "evening-ride-2027-09-28",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-09-28"
+  },
+  {
+   "id": "evening-ride-2027-09-30",
+   "activity": "evening-rides",
+   "type": "trip",
+   "title": "Evening ride: Stanley Park to Spanish Banks",
+   "start": "2027-09-30"
+  },
+  {
+   "id": "sunday-ride-2027-05-02",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Iona Jetty",
+   "start": "2027-05-02"
+  },
+  {
+   "id": "sunday-ride-2027-05-09",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Pajo's, Steveston",
+   "start": "2027-05-09"
+  },
+  {
+   "id": "sunday-ride-2027-05-16",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Iona Jetty",
+   "start": "2027-05-16"
+  },
+  {
+   "id": "sunday-ride-2027-05-23",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Pajo's, Steveston",
+   "start": "2027-05-23"
+  },
+  {
+   "id": "sunday-ride-2027-05-30",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Iona Jetty",
+   "start": "2027-05-30"
+  },
+  {
+   "id": "sunday-ride-2027-06-06",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Pajo's, Steveston",
+   "start": "2027-06-06"
+  },
+  {
+   "id": "sunday-ride-2027-06-13",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Iona Jetty",
+   "start": "2027-06-13"
+  },
+  {
+   "id": "sunday-ride-2027-06-20",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Pajo's, Steveston",
+   "start": "2027-06-20"
+  },
+  {
+   "id": "sunday-ride-2027-06-27",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Iona Jetty",
+   "start": "2027-06-27"
+  },
+  {
+   "id": "sunday-ride-2027-07-04",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Pajo's, Steveston",
+   "start": "2027-07-04"
+  },
+  {
+   "id": "sunday-ride-2027-07-11",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Iona Jetty",
+   "start": "2027-07-11"
+  },
+  {
+   "id": "sunday-ride-2027-07-18",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Pajo's, Steveston",
+   "start": "2027-07-18"
+  },
+  {
+   "id": "sunday-ride-2027-07-25",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Iona Jetty",
+   "start": "2027-07-25"
+  },
+  {
+   "id": "sunday-ride-2027-08-08",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Iona Jetty",
+   "start": "2027-08-08"
+  },
+  {
+   "id": "sunday-ride-2027-08-15",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Pajo's, Steveston",
+   "start": "2027-08-15"
+  },
+  {
+   "id": "sunday-ride-2027-08-22",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Iona Jetty",
+   "start": "2027-08-22"
+  },
+  {
+   "id": "sunday-ride-2027-08-29",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Pajo's, Steveston",
+   "start": "2027-08-29"
+  },
+  {
+   "id": "sunday-ride-2027-09-05",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Iona Jetty",
+   "start": "2027-09-05"
+  },
+  {
+   "id": "sunday-ride-2027-09-12",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Pajo's, Steveston",
+   "start": "2027-09-12"
+  },
+  {
+   "id": "sunday-ride-2027-09-19",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Iona Jetty",
+   "start": "2027-09-19"
+  },
+  {
+   "id": "sunday-ride-2027-09-26",
+   "activity": "sunday-rides",
+   "type": "trip",
+   "title": "Sunday ride: Pajo's, Steveston",
+   "start": "2027-09-26"
   }
  ]
 }

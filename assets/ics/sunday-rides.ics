@@ -1,0 +1,296 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Restless & Reckless Adventure Club//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:R&R · Sunday ride: Iona Jetty or Steveston
+X-WR-TIMEZONE:America/Vancouver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:sunday-rides-onsale@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Sunday rides go on sale
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-05-02@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Sunday ride: Iona Jetty
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-05-09@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Sunday ride: Pajo's\, Steveston
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-05-16@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Sunday ride: Iona Jetty
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-05-23@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Sunday ride: Pajo's\, Steveston
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-05-30@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Sunday ride: Iona Jetty
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-06-06@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Sunday ride: Pajo's\, Steveston
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-06-13@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Sunday ride: Iona Jetty
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-06-20@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Sunday ride: Pajo's\, Steveston
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-06-27@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Sunday ride: Iona Jetty
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-07-04@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Sunday ride: Pajo's\, Steveston
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-07-11@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Sunday ride: Iona Jetty
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-07-18@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Sunday ride: Pajo's\, Steveston
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-07-25@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Sunday ride: Iona Jetty
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-08-08@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Sunday ride: Iona Jetty
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-08-15@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Sunday ride: Pajo's\, Steveston
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-08-22@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Sunday ride: Iona Jetty
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-08-29@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Sunday ride: Pajo's\, Steveston
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-09-05@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Sunday ride: Iona Jetty
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-09-12@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Sunday ride: Pajo's\, Steveston
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-09-19@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Sunday ride: Iona Jetty
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-ride-2027-09-26@restlessreckless.com
+DTSTAMP:20261220T190447Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Sunday ride: Pajo's\, Steveston
+LOCATION:West End\, Vancouver to Richmond
+DESCRIPTION:Sunday ride: Iona Jetty or Steveston with The Restless & Reck
+ less Adventure Club. Details: https://www.restlessreckless.com/daily-adv
+ entures/city-rides#sunday
+URL:https://www.restlessreckless.com/daily-adventures/city-rides#sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
