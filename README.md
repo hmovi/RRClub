@@ -1,41 +1,31 @@
 # The Restless & Reckless Adventure Club
 
-Website for R&R Adventure Club — international ski & snowboard trips, 2027/2028. A Soliton Power company.
+Website for the R&R Adventure Club: ski, snowboard and surf trips for 2027/28, custom trips, and weekend daily adventures in Vancouver and London. A Soliton Power company.
 
-Plain HTML/CSS/JS, deployed on Vercel (no build step). `cleanUrls` is on, so `/who-we-are` serves `who-we-are.html`.
+Plain HTML/CSS/JS on Vercel with no build step. `cleanUrls` is on, so `/who-we-are` serves `who-we-are.html`.
 
 ## Pages
 | URL | File |
 |---|---|
 | `/` | `index.html` |
+| `/calendar` | `calendar.html` |
+| `/daily-adventures` | `daily-adventures.html` |
+| `/daily-adventures/{what-to-expect,london,vancouver-hiking,vancouver-biking}` | `daily-adventures/*.html` |
+| `/custom-daily-adventures` | `custom-daily-adventures.html` |
+| `/adventures` (27/28 trips) | `adventures.html` |
+| `/adventures/{tofino-2027,whistler-2028,sri-lanka-surf-2028,hokkaido,canada,hakuba,france,austria,switzerland}` | `adventures/*.html` |
+| `/custom-travel-adventures` | `custom-travel-adventures.html` |
+| `/what-to-expect` (trips) | `what-to-expect.html` |
 | `/who-we-are` | `who-we-are.html` |
-| `/what-to-expect` | `what-to-expect.html` |
-| `/adventures` | `adventures.html` |
-| `/adventures/{canada,hokkaido,hakuba,france,austria,switzerland}` | `adventures/*.html` |
-| `/symphony57` | `symphony57.html` (intentionally empty for now) |
 | `/contact` | `contact.html` |
+| `/privacy`, `/cookies` | `privacy.html`, `cookies.html` |
+
+Redirects for removed pages live in `vercel.json`.
 
 ## Editing
-- **Text:** edit the HTML file for the page. Styles live in `styles.css` (Soliton Power colours are the CSS variables at the top).
-- **Photos:** our own photos are in `assets/img/` as WebP (`name.webp` full size, `name-sm.webp` small). Destination previews use stock photos until our own trip photos replace them.
-- **Videos:** `assets/video/*.mp4` (muted, looping, H.264) with a `.jpg` poster each. Videos lazy-load and only play while on screen.
-
-## HubSpot forms
-- Newsletter signup → `api/newsletter.js` → HubSpot form "R&R Newsletter Sign-up"
-- Contact us (`/contact`, `/custom-travel-adventures`, `/custom-daily-adventures`) → `api/contact-us.js` → HubSpot form "R&R Contact Us"
-
-## Notify forms
-The destination "notify me" forms post to `api/contact.js` (a Vercel function) which emails you through [Resend](https://resend.com). In Vercel → Settings → Environment Variables add:
-- `RESEND_API_KEY`
-- `CONTACT_TO` – inbox for enquiries
-- `CONTACT_FROM` – sender on a domain verified in Resend, e.g. `R&R Club <trips@yourdomain.com>`
-
-Until those are set, the forms show a friendly fallback with the email address.
-
-## Analytics
-Vercel Web Analytics and Speed Insights scripts are included — turn them on in the Vercel project (Analytics tab).
-
-## Before launch
-- Instagram and YouTube are linked in the footer (channels launch 2027). Add TikTok and the contact page links if wanted.
-- Canonical tags, `sitemap.xml` and `robots.txt` use `https://www.restlessreckless.com`.
-- Google Tag Manager container `GTM-WR6L3QTS` is in the `<head>` and `<body>` of every page.
+- **Text:** edit the HTML file for the page. Styles are in `styles.css`.
+- **Photos:** our own photos are in `assets/img/` as WebP.
+- **Calendar:** edit `assets/data/events.json`, then run `python3 scripts/build_calendar.py` to rebuild `calendar.ics` and `assets/ics/`.
+- **Live snow and surf:** `api/conditions.js` (MET Norway and Open-Meteo, cached 4 hours), shown by `wx.js`.
+- **Forms:** `api/newsletter.js`, `api/contact-us.js` (contact page) and `api/contact.js` (trip notify forms).
+- **SEO and AI:** `sitemap.xml`, `robots.txt` and `llms.txt`. Update them when pages change.
