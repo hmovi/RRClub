@@ -50,11 +50,6 @@
   ],
   "redirects": [
     {
-      "source": "/daily-adventures/vancouver-hiking",
-      "destination": "/daily-adventures/vancouver-biking",
-      "permanent": true
-    },
-    {
       "source": "/daily-adventures/vancouver",
       "destination": "/daily-adventures/vancouver-biking",
       "permanent": true

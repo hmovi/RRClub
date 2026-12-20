@@ -86,6 +86,14 @@
    "tba": "Our 2027 and 2028 daily adventures calendar is coming soon."
   },
   {
+   "id": "vancouver-hiking",
+   "name": "Vancouver hiking",
+   "category": "daily",
+   "url": "/daily-adventures/vancouver-hiking",
+   "location": "North Shore and Sea to Sky, BC",
+   "tba": "Schedule coming February 2027."
+  },
+  {
    "id": "seymour-valley",
    "name": "Seymour Valley bike day",
    "category": "daily",
