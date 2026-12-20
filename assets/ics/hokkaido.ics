@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Restless & Reckless Adventure Club//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:R&R · Hokkaido\, Japan
+X-WR-TIMEZONE:America/Vancouver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:hokkaido-trip@restlessreckless.com
+DTSTAMP:20261220T082418Z
+DTSTART;VALUE=DATE:20280205
+DTEND;VALUE=DATE:20280216
+SUMMARY:Hokkaido\, Japan
+LOCATION:Sapporo & Niseko\, Japan
+DESCRIPTION:Hokkaido\, Japan with The Restless & Reckless Adventure Club.
+  Details: https://www.restlessreckless.com/adventures/hokkaido
+URL:https://www.restlessreckless.com/adventures/hokkaido
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

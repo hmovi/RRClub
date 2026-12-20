@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Restless & Reckless Adventure Club//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:R&R · Whistler 2028
+X-WR-TIMEZONE:America/Vancouver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:whistler-2028-onsale@restlessreckless.com
+DTSTAMP:20261220T082418Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Whistler 2028 goes on sale
+LOCATION:Whistler\, BC\, Canada
+DESCRIPTION:Whistler 2028 with The Restless & Reckless Adventure Club. De
+ tails: https://www.restlessreckless.com/adventures/whistler-2028
+URL:https://www.restlessreckless.com/adventures/whistler-2028
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:whistler-2028-trip@restlessreckless.com
+DTSTAMP:20261220T082418Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280120
+SUMMARY:Whistler 2028
+LOCATION:Whistler\, BC\, Canada
+DESCRIPTION:Whistler 2028 with The Restless & Reckless Adventure Club. De
+ tails: https://www.restlessreckless.com/adventures/whistler-2028
+URL:https://www.restlessreckless.com/adventures/whistler-2028
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
