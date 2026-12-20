@@ -106,7 +106,7 @@
    "name": "Galloping Goose island bike day",
    "category": "daily",
    "url": "/daily-adventures/galloping-goose",
-   "location": "West End, Vancouver to Victoria, BC"
+   "location": "Scott Road Station, Surrey to Victoria, BC"
   },
   {
    "id": "evening-rides",
@@ -121,6 +121,13 @@
    "category": "daily",
    "url": "/daily-adventures/city-rides#sunday",
    "location": "West End, Vancouver to Richmond"
+  },
+  {
+   "id": "bowen-island",
+   "name": "Bowen Island bike day",
+   "category": "daily",
+   "url": "/daily-adventures/bowen-island",
+   "location": "West End, Vancouver to Bowen Island, BC"
   }
  ],
  "events": [
@@ -689,6 +696,41 @@
    "type": "trip",
    "title": "Sunday ride: Pajo's, Steveston",
    "start": "2027-09-26"
+  },
+  {
+   "id": "bowen-island-onsale",
+   "activity": "bowen-island",
+   "type": "onsale",
+   "title": "Bowen Island bike days go on sale",
+   "start": "2027-03-01"
+  },
+  {
+   "id": "bowen-island-jun",
+   "activity": "bowen-island",
+   "type": "trip",
+   "title": "Bowen Island bike day",
+   "start": "2027-06-26"
+  },
+  {
+   "id": "bowen-island-jul",
+   "activity": "bowen-island",
+   "type": "trip",
+   "title": "Bowen Island bike day",
+   "start": "2027-07-17"
+  },
+  {
+   "id": "bowen-island-aug",
+   "activity": "bowen-island",
+   "type": "trip",
+   "title": "Bowen Island bike day",
+   "start": "2027-08-28"
+  },
+  {
+   "id": "bowen-island-sep",
+   "activity": "bowen-island",
+   "type": "trip",
+   "title": "Bowen Island bike day",
+   "start": "2027-09-25"
   }
  ]
 }
