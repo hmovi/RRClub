@@ -25,21 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:evening-rides-onsale@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;VALUE=DATE:20270401
-DTEND;VALUE=DATE:20270402
-SUMMARY:Evening rides go on sale
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-05-04@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270504T174500
 DTEND;TZID=America/Vancouver:20270504T203000
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -51,21 +38,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-05-06@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270506T174500
-DTEND;TZID=America/Vancouver:20270506T203000
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-05-11@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270511T174500
 DTEND;TZID=America/Vancouver:20270511T203000
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -77,21 +51,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-05-13@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270513T180000
-DTEND;TZID=America/Vancouver:20270513T204500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-05-18@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270518T180000
 DTEND;TZID=America/Vancouver:20270518T204500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -103,21 +64,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-05-20@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270520T180000
-DTEND;TZID=America/Vancouver:20270520T204500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-05-25@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270525T180000
 DTEND;TZID=America/Vancouver:20270525T204500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -129,21 +77,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-05-27@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270527T180000
-DTEND;TZID=America/Vancouver:20270527T204500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-06-01@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270601T180000
 DTEND;TZID=America/Vancouver:20270601T204500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -155,21 +90,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-06-03@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270603T180000
-DTEND;TZID=America/Vancouver:20270603T204500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-06-08@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270608T180000
 DTEND;TZID=America/Vancouver:20270608T204500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -181,21 +103,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-06-10@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270610T180000
-DTEND;TZID=America/Vancouver:20270610T204500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-06-15@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270615T180000
 DTEND;TZID=America/Vancouver:20270615T204500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -207,21 +116,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-06-17@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270617T180000
-DTEND;TZID=America/Vancouver:20270617T204500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-06-22@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270622T180000
 DTEND;TZID=America/Vancouver:20270622T204500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -233,21 +129,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-06-24@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270624T180000
-DTEND;TZID=America/Vancouver:20270624T204500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-06-29@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270629T180000
 DTEND;TZID=America/Vancouver:20270629T204500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -260,7 +143,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:evening-ride-2027-07-06@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270706T180000
 DTEND;TZID=America/Vancouver:20270706T204500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -272,21 +155,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-07-08@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270708T180000
-DTEND;TZID=America/Vancouver:20270708T204500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-07-13@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270713T180000
 DTEND;TZID=America/Vancouver:20270713T204500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -298,21 +168,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-07-15@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270715T180000
-DTEND;TZID=America/Vancouver:20270715T204500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-07-20@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270720T180000
 DTEND;TZID=America/Vancouver:20270720T204500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -324,21 +181,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-07-22@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270722T180000
-DTEND;TZID=America/Vancouver:20270722T204500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-07-27@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270727T180000
 DTEND;TZID=America/Vancouver:20270727T204500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -350,21 +194,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-07-29@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270729T180000
-DTEND;TZID=America/Vancouver:20270729T204500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-08-03@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270803T180000
 DTEND;TZID=America/Vancouver:20270803T204500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -376,21 +207,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-08-05@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270805T180000
-DTEND;TZID=America/Vancouver:20270805T204500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-08-10@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270810T174500
 DTEND;TZID=America/Vancouver:20270810T203000
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -402,21 +220,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-08-12@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270812T174500
-DTEND;TZID=America/Vancouver:20270812T203000
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-08-17@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270817T173000
 DTEND;TZID=America/Vancouver:20270817T201500
 SUMMARY:Evening ride: Stanley Park to Spanish Banks
@@ -428,21 +233,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-08-19@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270819T173000
-DTEND;TZID=America/Vancouver:20270819T201500
-SUMMARY:Evening ride: Stanley Park to Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-08-24@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270824T173000
 DTEND;TZID=America/Vancouver:20270824T193000
 SUMMARY:Evening ride: Spanish Banks
@@ -454,21 +246,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-08-26@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270826T173000
-DTEND;TZID=America/Vancouver:20270826T193000
-SUMMARY:Evening ride: Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-08-31@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270831T173000
 DTEND;TZID=America/Vancouver:20270831T193000
 SUMMARY:Evening ride: Spanish Banks
@@ -480,21 +259,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-09-02@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270902T173000
-DTEND;TZID=America/Vancouver:20270902T193000
-SUMMARY:Evening ride: Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-09-07@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270907T173000
 DTEND;TZID=America/Vancouver:20270907T193000
 SUMMARY:Evening ride: Spanish Banks
@@ -506,21 +272,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-09-09@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270909T173000
-DTEND;TZID=America/Vancouver:20270909T193000
-SUMMARY:Evening ride: Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-09-14@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270914T173000
 DTEND;TZID=America/Vancouver:20270914T193000
 SUMMARY:Evening ride: Spanish Banks
@@ -532,21 +285,8 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-09-16@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270916T173000
-DTEND;TZID=America/Vancouver:20270916T193000
-SUMMARY:Evening ride: Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-09-21@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270921T173000
 DTEND;TZID=America/Vancouver:20270921T193000
 SUMMARY:Evening ride: Spanish Banks
@@ -558,36 +298,10 @@ URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evening-ride-2027-09-23@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270923T173000
-DTEND;TZID=America/Vancouver:20270923T193000
-SUMMARY:Evening ride: Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:evening-ride-2027-09-28@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270928T173000
 DTEND;TZID=America/Vancouver:20270928T193000
-SUMMARY:Evening ride: Spanish Banks
-LOCATION:West End\, Vancouver
-DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless
-  & Reckless Adventure Club. Details: https://www.restlessreckless.com/da
- ily-adventures/city-rides#evening
-URL:https://www.restlessreckless.com/daily-adventures/city-rides#evening
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:evening-ride-2027-09-30@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;TZID=America/Vancouver:20270930T173000
-DTEND;TZID=America/Vancouver:20270930T193000
 SUMMARY:Evening ride: Spanish Banks
 LOCATION:West End\, Vancouver
 DESCRIPTION:Evening ride: Stanley Park to Spanish Banks with The Restless

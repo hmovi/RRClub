@@ -25,22 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:seymour-valley-onsale@restlessreckless.com
-DTSTAMP:20261220T195446Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
-SUMMARY:Seymour Valley bike days go on sale
-LOCATION:West End\, Vancouver to Lower Seymour Conservation Reserve\, Nor
- th Vancouver
-DESCRIPTION:Seymour Valley bike day with The Restless & Reckless Adventur
- e Club. Details: https://www.restlessreckless.com/daily-adventures/seymo
- ur-valley
-URL:https://www.restlessreckless.com/daily-adventures/seymour-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:seymour-valley-jun@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270612T090000
 DTEND;TZID=America/Vancouver:20270612T153000
 SUMMARY:Seymour Valley bike day
@@ -54,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seymour-valley-jul@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270724T090000
 DTEND;TZID=America/Vancouver:20270724T153000
 SUMMARY:Seymour Valley bike day
@@ -68,7 +54,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seymour-valley-aug@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270814T090000
 DTEND;TZID=America/Vancouver:20270814T153000
 SUMMARY:Seymour Valley bike day
@@ -82,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seymour-valley-sep@restlessreckless.com
-DTSTAMP:20261220T195446Z
+DTSTAMP:20261222T100834Z
 DTSTART;TZID=America/Vancouver:20270918T090000
 DTEND;TZID=America/Vancouver:20270918T153000
 SUMMARY:Seymour Valley bike day

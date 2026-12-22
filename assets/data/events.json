@@ -1,19 +1,36 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "activities": [
   {
    "id": "whistler-2028",
    "name": "Whistler 2028",
    "category": "ski",
    "url": "/adventures/whistler-2028",
-   "location": "Whistler, BC, Canada"
+   "location": "Whistler, BC, Canada",
+   "kind": "trip",
+   "sports": [
+    "Ski & snowboard"
+   ],
+   "region": "Whistler",
+   "price": "$5,000 USD",
+   "level": "All levels",
+   "spots": 20,
+   "onSale": "2027-05-01"
   },
   {
    "id": "hokkaido",
    "name": "Hokkaido, Japan",
    "category": "ski",
    "url": "/adventures/hokkaido",
-   "location": "Sapporo & Niseko, Japan"
+   "location": "Sapporo & Niseko, Japan",
+   "kind": "trip",
+   "sports": [
+    "Ski & snowboard"
+   ],
+   "region": "Japan",
+   "price": "$4,500 USD",
+   "spots": 20,
+   "onSale": "2027-07"
   },
   {
    "id": "canada",
@@ -60,14 +77,33 @@
    "name": "Tofino 2027",
    "category": "surf",
    "url": "/adventures/tofino-2027",
-   "location": "Tofino, BC, Canada"
+   "location": "Tofino, BC, Canada",
+   "kind": "trip",
+   "sports": [
+    "Surf",
+    "Bike",
+    "Yoga"
+   ],
+   "region": "Vancouver Island",
+   "price": "$3,500 USD",
+   "spots": 20,
+   "onSale": "2027-04-01"
   },
   {
    "id": "sri-lanka-surf-2028",
    "name": "Sri Lanka surf 2028",
    "category": "surf",
    "url": "/adventures/sri-lanka-surf-2028",
-   "location": "Sri Lanka"
+   "location": "Sri Lanka",
+   "kind": "trip",
+   "sports": [
+    "Surf",
+    "Yoga"
+   ],
+   "region": "Sri Lanka",
+   "price": "$2,800 USD",
+   "spots": 20,
+   "onSale": "2027-07-01"
   },
   {
    "id": "custom",
@@ -76,14 +112,6 @@
    "url": "/custom-travel-adventures",
    "location": "Private groups",
    "tba": "Private and large-group trips run on your dates. Get in touch for a flat-rate quote."
-  },
-  {
-   "id": "london",
-   "name": "London hiking",
-   "category": "daily",
-   "url": "/daily-adventures/london",
-   "location": "London, UK",
-   "tba": "Our 2027 and 2028 daily adventures calendar is coming soon."
   },
   {
    "id": "vancouver-hiking",
@@ -98,14 +126,34 @@
    "name": "Seymour Valley bike day",
    "category": "daily",
    "url": "/daily-adventures/seymour-valley",
-   "location": "West End, Vancouver to Lower Seymour Conservation Reserve, North Vancouver"
+   "location": "West End, Vancouver to Lower Seymour Conservation Reserve, North Vancouver",
+   "kind": "day",
+   "sports": [
+    "Bike"
+   ],
+   "region": "Vancouver",
+   "price": "$20 CAD",
+   "level": "Moderate · about 55 km",
+   "spots": 20,
+   "rental": true,
+   "onSale": "2027-03-01"
   },
   {
    "id": "galloping-goose",
    "name": "Galloping Goose full trail day",
    "category": "daily",
    "url": "/daily-adventures/galloping-goose",
-   "location": "Tsawwassen or Swartz Bay ferry terminal, BC"
+   "location": "Tsawwassen or Swartz Bay ferry terminal, BC",
+   "kind": "day",
+   "sports": [
+    "Bike"
+   ],
+   "region": "Vancouver Island",
+   "price": "$80 CAD",
+   "extra": "Plus ferry, about $44 return from Tsawwassen. You buy your own.",
+   "level": "Hard · about 170 km",
+   "spots": 20,
+   "onSale": "2027-03-01"
   },
   {
    "id": "evening-rides",
@@ -113,7 +161,16 @@
    "category": "daily",
    "url": "/daily-adventures/city-rides#evening",
    "location": "West End, Vancouver",
-   "series": "Every Tuesday and Thursday"
+   "series": "Every Tuesday",
+   "kind": "weekly",
+   "sports": [
+    "Bike"
+   ],
+   "region": "Vancouver",
+   "price": "$10 CAD",
+   "level": "Easy · about 33 km",
+   "rental": true,
+   "onSale": "2027-04-01"
   },
   {
    "id": "sunday-rides",
@@ -121,46 +178,37 @@
    "category": "daily",
    "url": "/daily-adventures/city-rides#sunday",
    "location": "West End, Vancouver to Richmond",
-   "series": "Every Sunday"
+   "series": "Every Sunday",
+   "kind": "weekly",
+   "sports": [
+    "Bike"
+   ],
+   "region": "Vancouver",
+   "price": "$20 CAD",
+   "level": "Easy to moderate · about 50 km",
+   "rental": true,
+   "onSale": "2027-04-01"
   },
   {
    "id": "bowen-island",
    "name": "Bowen Island bike day",
    "category": "daily",
    "url": "/daily-adventures/bowen-island",
-   "location": "West End, Vancouver to Bowen Island, BC"
+   "location": "West End, Vancouver to Bowen Island, BC",
+   "kind": "day",
+   "sports": [
+    "Bike"
+   ],
+   "region": "Vancouver",
+   "price": "$60 CAD",
+   "extra": "Plus ferry, about $13 return. You buy your own.",
+   "level": "Moderate to hard · about 55 km",
+   "spots": 20,
+   "rental": true,
+   "onSale": "2027-03-01"
   }
  ],
  "events": [
-  {
-   "id": "tofino-2027-onsale",
-   "activity": "tofino-2027",
-   "type": "onsale",
-   "title": "Tofino 2027 goes on sale",
-   "start": "2027-04-01"
-  },
-  {
-   "id": "whistler-2028-onsale",
-   "activity": "whistler-2028",
-   "type": "onsale",
-   "title": "Whistler 2028 goes on sale",
-   "start": "2027-05-01"
-  },
-  {
-   "id": "sri-lanka-surf-2028-onsale",
-   "activity": "sri-lanka-surf-2028",
-   "type": "onsale",
-   "title": "Sri Lanka surf 2028 goes on sale",
-   "start": "2027-07-01"
-  },
-  {
-   "id": "hokkaido-onsale",
-   "activity": "hokkaido",
-   "type": "onsale",
-   "title": "Hokkaido goes on sale",
-   "start": "2027-07",
-   "precision": "month"
-  },
   {
    "id": "tofino-2027-jul",
    "activity": "tofino-2027",
@@ -202,13 +250,6 @@
    "end": "2028-02-15"
   },
   {
-   "id": "galloping-goose-onsale",
-   "activity": "galloping-goose",
-   "type": "onsale",
-   "title": "Galloping Goose full trail days go on sale",
-   "start": "2027-03-01"
-  },
-  {
    "id": "galloping-goose-jun",
    "activity": "galloping-goose",
    "type": "trip",
@@ -243,13 +284,6 @@
    "start": "2027-09-11",
    "time": "06:30",
    "endTime": "22:35"
-  },
-  {
-   "id": "bowen-island-onsale",
-   "activity": "bowen-island",
-   "type": "onsale",
-   "title": "Bowen Island bike days go on sale",
-   "start": "2027-03-01"
   },
   {
    "id": "bowen-island-jun",
@@ -288,13 +322,6 @@
    "endTime": "17:00"
   },
   {
-   "id": "seymour-valley-onsale",
-   "activity": "seymour-valley",
-   "type": "onsale",
-   "title": "Seymour Valley bike days go on sale",
-   "start": "2027-03-01"
-  },
-  {
    "id": "seymour-valley-jun",
    "activity": "seymour-valley",
    "type": "trip",
@@ -331,34 +358,11 @@
    "endTime": "15:30"
   },
   {
-   "id": "evening-rides-onsale",
-   "activity": "evening-rides",
-   "type": "onsale",
-   "title": "Evening rides go on sale",
-   "start": "2027-04-01"
-  },
-  {
-   "id": "sunday-rides-onsale",
-   "activity": "sunday-rides",
-   "type": "onsale",
-   "title": "Sunday rides go on sale",
-   "start": "2027-04-01"
-  },
-  {
    "id": "evening-ride-2027-05-04",
    "activity": "evening-rides",
    "type": "trip",
    "title": "Evening ride: Stanley Park to Spanish Banks",
    "start": "2027-05-04",
-   "time": "17:45",
-   "endTime": "20:30"
-  },
-  {
-   "id": "evening-ride-2027-05-06",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-05-06",
    "time": "17:45",
    "endTime": "20:30"
   },
@@ -372,29 +376,11 @@
    "endTime": "20:30"
   },
   {
-   "id": "evening-ride-2027-05-13",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-05-13",
-   "time": "18:00",
-   "endTime": "20:45"
-  },
-  {
    "id": "evening-ride-2027-05-18",
    "activity": "evening-rides",
    "type": "trip",
    "title": "Evening ride: Stanley Park to Spanish Banks",
    "start": "2027-05-18",
-   "time": "18:00",
-   "endTime": "20:45"
-  },
-  {
-   "id": "evening-ride-2027-05-20",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-05-20",
    "time": "18:00",
    "endTime": "20:45"
   },
@@ -408,29 +394,11 @@
    "endTime": "20:45"
   },
   {
-   "id": "evening-ride-2027-05-27",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-05-27",
-   "time": "18:00",
-   "endTime": "20:45"
-  },
-  {
    "id": "evening-ride-2027-06-01",
    "activity": "evening-rides",
    "type": "trip",
    "title": "Evening ride: Stanley Park to Spanish Banks",
    "start": "2027-06-01",
-   "time": "18:00",
-   "endTime": "20:45"
-  },
-  {
-   "id": "evening-ride-2027-06-03",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-06-03",
    "time": "18:00",
    "endTime": "20:45"
   },
@@ -444,15 +412,6 @@
    "endTime": "20:45"
   },
   {
-   "id": "evening-ride-2027-06-10",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-06-10",
-   "time": "18:00",
-   "endTime": "20:45"
-  },
-  {
    "id": "evening-ride-2027-06-15",
    "activity": "evening-rides",
    "type": "trip",
@@ -462,29 +421,11 @@
    "endTime": "20:45"
   },
   {
-   "id": "evening-ride-2027-06-17",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-06-17",
-   "time": "18:00",
-   "endTime": "20:45"
-  },
-  {
    "id": "evening-ride-2027-06-22",
    "activity": "evening-rides",
    "type": "trip",
    "title": "Evening ride: Stanley Park to Spanish Banks",
    "start": "2027-06-22",
-   "time": "18:00",
-   "endTime": "20:45"
-  },
-  {
-   "id": "evening-ride-2027-06-24",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-06-24",
    "time": "18:00",
    "endTime": "20:45"
   },
@@ -507,29 +448,11 @@
    "endTime": "20:45"
   },
   {
-   "id": "evening-ride-2027-07-08",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-07-08",
-   "time": "18:00",
-   "endTime": "20:45"
-  },
-  {
    "id": "evening-ride-2027-07-13",
    "activity": "evening-rides",
    "type": "trip",
    "title": "Evening ride: Stanley Park to Spanish Banks",
    "start": "2027-07-13",
-   "time": "18:00",
-   "endTime": "20:45"
-  },
-  {
-   "id": "evening-ride-2027-07-15",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-07-15",
    "time": "18:00",
    "endTime": "20:45"
   },
@@ -543,29 +466,11 @@
    "endTime": "20:45"
   },
   {
-   "id": "evening-ride-2027-07-22",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-07-22",
-   "time": "18:00",
-   "endTime": "20:45"
-  },
-  {
    "id": "evening-ride-2027-07-27",
    "activity": "evening-rides",
    "type": "trip",
    "title": "Evening ride: Stanley Park to Spanish Banks",
    "start": "2027-07-27",
-   "time": "18:00",
-   "endTime": "20:45"
-  },
-  {
-   "id": "evening-ride-2027-07-29",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-07-29",
    "time": "18:00",
    "endTime": "20:45"
   },
@@ -579,29 +484,11 @@
    "endTime": "20:45"
   },
   {
-   "id": "evening-ride-2027-08-05",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-08-05",
-   "time": "18:00",
-   "endTime": "20:45"
-  },
-  {
    "id": "evening-ride-2027-08-10",
    "activity": "evening-rides",
    "type": "trip",
    "title": "Evening ride: Stanley Park to Spanish Banks",
    "start": "2027-08-10",
-   "time": "17:45",
-   "endTime": "20:30"
-  },
-  {
-   "id": "evening-ride-2027-08-12",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-08-12",
    "time": "17:45",
    "endTime": "20:30"
   },
@@ -615,29 +502,11 @@
    "endTime": "20:15"
   },
   {
-   "id": "evening-ride-2027-08-19",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Stanley Park to Spanish Banks",
-   "start": "2027-08-19",
-   "time": "17:30",
-   "endTime": "20:15"
-  },
-  {
    "id": "evening-ride-2027-08-24",
    "activity": "evening-rides",
    "type": "trip",
    "title": "Evening ride: Spanish Banks",
    "start": "2027-08-24",
-   "time": "17:30",
-   "endTime": "19:30"
-  },
-  {
-   "id": "evening-ride-2027-08-26",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Spanish Banks",
-   "start": "2027-08-26",
    "time": "17:30",
    "endTime": "19:30"
   },
@@ -651,29 +520,11 @@
    "endTime": "19:30"
   },
   {
-   "id": "evening-ride-2027-09-02",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Spanish Banks",
-   "start": "2027-09-02",
-   "time": "17:30",
-   "endTime": "19:30"
-  },
-  {
    "id": "evening-ride-2027-09-07",
    "activity": "evening-rides",
    "type": "trip",
    "title": "Evening ride: Spanish Banks",
    "start": "2027-09-07",
-   "time": "17:30",
-   "endTime": "19:30"
-  },
-  {
-   "id": "evening-ride-2027-09-09",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Spanish Banks",
-   "start": "2027-09-09",
    "time": "17:30",
    "endTime": "19:30"
   },
@@ -687,15 +538,6 @@
    "endTime": "19:30"
   },
   {
-   "id": "evening-ride-2027-09-16",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Spanish Banks",
-   "start": "2027-09-16",
-   "time": "17:30",
-   "endTime": "19:30"
-  },
-  {
    "id": "evening-ride-2027-09-21",
    "activity": "evening-rides",
    "type": "trip",
@@ -705,29 +547,11 @@
    "endTime": "19:30"
   },
   {
-   "id": "evening-ride-2027-09-23",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Spanish Banks",
-   "start": "2027-09-23",
-   "time": "17:30",
-   "endTime": "19:30"
-  },
-  {
    "id": "evening-ride-2027-09-28",
    "activity": "evening-rides",
    "type": "trip",
    "title": "Evening ride: Spanish Banks",
    "start": "2027-09-28",
-   "time": "17:30",
-   "endTime": "19:30"
-  },
-  {
-   "id": "evening-ride-2027-09-30",
-   "activity": "evening-rides",
-   "type": "trip",
-   "title": "Evening ride: Spanish Banks",
-   "start": "2027-09-30",
    "time": "17:30",
    "endTime": "19:30"
   },

@@ -63,6 +63,11 @@
       "source": "/custom-adventures",
       "destination": "/custom-travel-adventures",
       "permanent": true
+    },
+    {
+      "source": "/daily-adventures/london",
+      "destination": "/daily-adventures",
+      "permanent": true
     }
   ]
 }
