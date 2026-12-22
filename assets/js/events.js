@@ -1,6 +1,6 @@
 /* Upcoming event cards with filters and sign-up. Markup: <div class="ev" data-events></div>
-   Reads /assets/data/events.json. Weekly rides (activities with "series") share one card, with a date picker in the sign-up form.
-   Sign-ups post to /api/contact-us (HubSpot). No payment is taken here. */
+   Reads /assets/data/events.json. Weekly rides (activities with "series") share one card, showing the first and last date.
+   The button opens a newsletter sign-up (/api/newsletter) so people hear when tickets go on sale. */
 (function(){
   'use strict';
   var root=document.querySelector('[data-events]');if(!root)return;
@@ -16,7 +16,7 @@
   function sale(a){if(!a.onSale)return '';var x=d(a.onSale);if(x<=new Date())return 'On sale now';
     return 'On sale '+(a.onSale.length>7?M[x.getMonth()]+' '+x.getDate()+', ':LONG[x.getMonth()]+' ')+x.getFullYear();}
 
-  fetch('/assets/data/events.json?v=3').then(function(r){if(!r.ok)throw 0;return r.json();}).then(start).catch(function(){
+  fetch('/assets/data/events.json?v=4').then(function(r){if(!r.ok)throw 0;return r.json();}).then(start).catch(function(){
     root.innerHTML='<p>Events could not load. Email <a href="mailto:team@restlessreckless.com">team@restlessreckless.com</a> and we will help.</p>';});
 
   function start(data){
@@ -52,7 +52,7 @@
         (a.level?'<p class="ev-spots">'+esc(a.level)+'</p>':'')+
         '<p class="ev-status">'+esc(sale(a))+'</p>'+(a.spots?'<p class="ev-spots">'+a.spots+' spots per '+(a.kind==='trip'?'trip':'ride')+'</p>':'')+
         '<div class="ev-price"><div><b>'+esc(a.price)+'</b><span>per person</span>'+(a.extra?'<span>'+esc(a.extra)+'</span>':'')+(a.rental?'<span>Bring a bike, or rent from our partners for less.</span>':'')+'</div>'+
-        '<button type="button" class="btn btn-dark" data-sign="'+i+'" aria-label="Sign up for '+esc(a.name)+', '+esc(day(e.start))+'">Sign up</button></div><a class="ev-more" href="'+esc(a.url)+'" aria-label="Details for '+esc(a.name)+'">See details</a></li>';}
+        '<button type="button" class="btn btn-dark" data-sign="'+i+'" aria-label="Get on-sale updates for '+esc(a.name)+', '+esc(day(e.start))+'">Get on-sale updates</button></div><a class="ev-more" href="'+esc(a.url)+'" aria-label="Details for '+esc(a.name)+'">See details</a></li>';}
     function render(){
       shown=cards.map(function(c){if((f.kind&&c.a.kind!==f.kind)||(f.sport&&c.a.sports.indexOf(f.sport)<0)||(f.region&&c.a.region!==f.region))return null;
         var ds=f.month?c.dates.filter(function(e){return ym(e.start)===f.month;}):c.dates;return ds.length?{a:c.a,dates:ds}:null;}).filter(Boolean)
@@ -64,23 +64,18 @@
       if(tr.scrollLeft>=max-4)first=Math.max(0,shown.length-per);
       var from=first+1,to=Math.min(shown.length,first+per),txt='Showing '+(from===to?from:from+' to '+to)+' of '+shown.length+(shown.length===1?' event':' events');
       if(count.textContent!==txt)count.textContent=txt;btns[0].disabled=tr.scrollLeft<4;btns[1].disabled=tr.scrollLeft>=max-4;}
-    function open(c){var a=c.a,e=c.dates[0],s=sale(a);
-      dlg.innerHTML='<button type="button" class="ev-x" aria-label="Close">×</button><h3 id="ev-dlg-t">'+esc(a.name)+'</h3><p class="ev-sum">'+esc(a.series?a.series:e.end?day(e.start)+' to '+day(e.end):day(e.start)+(e.time?', '+hm(e.time):''))+' · '+esc(a.price)+' per person.'+(a.extra?' '+esc(a.extra):'')+'</p>'+
+    function open(c){var a=c.a,s=sale(a),live=s==='On sale now';
+      dlg.innerHTML='<button type="button" class="ev-x" aria-label="Close">×</button><h3 id="ev-dlg-t">'+(live?'Get ticket updates':'Know when tickets go on sale')+'</h3><p class="ev-sum"><b>'+esc(a.name)+'</b>'+(live?' is on sale now.':' goes '+esc(s.charAt(0).toLowerCase()+s.slice(1))+'.')+' Join our newsletter and we will email you '+(live?'the details.':'when tickets open.')+'</p>'+
         '<form class="form"><input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">'+
-        (a.series?'<div><label for="ev-date">Which date?</label><select id="ev-date" name="date">'+c.dates.map(function(x){return '<option>'+esc(day(x.start)+(x.time?', '+hm(x.time):''))+'</option>';}).join('')+'</select></div>':'')+
-        '<div class="ev-two"><div><label for="ev-name">Name</label><input id="ev-name" name="firstname" required maxlength="80" autocomplete="name"></div><div><label for="ev-n">How many people?</label><input id="ev-n" name="people" type="number" min="1" max="20" value="1" required></div></div>'+
-        '<div><label for="ev-mail">Email</label><input id="ev-mail" name="email" type="email" required autocomplete="email"></div>'+
-        (a.rental?'<div><label for="ev-bike">Bike</label><select id="ev-bike" name="bike"><option>Bringing my own</option><option>I want to rent from a partner</option></select></div>':'')+
-        '<p class="ev-fine">'+(s==='On sale now'?'No payment now. We will email you how to pay and confirm your spot.':'Tickets: '+esc(s.charAt(0).toLowerCase()+s.slice(1))+'. No payment now: we will email you when they open. Your spot is confirmed once you have a ticket.')+' See our <a href="/privacy">privacy policy</a>.</p>'+
-        '<button class="btn btn-dark" type="submit">Sign up</button><p class="form-status" role="status" aria-live="polite"></p></form>';
+        '<div><label for="ev-mail">Email</label><input id="ev-mail" name="email" type="email" required autocomplete="email" autofocus></div>'+
+        '<label class="consent"><input type="checkbox" name="consent" value="yes" required> Yes, email me the monthly R&amp;R newsletter. Unsubscribe anytime.</label>'+
+        '<button class="btn btn-dark" type="submit">Join the newsletter</button><p class="form-status" role="status" aria-live="polite"></p></form>';
       var form=dlg.querySelector('form'),st=dlg.querySelector('.form-status');
       form.addEventListener('submit',function(ev){ev.preventDefault();var v={};new FormData(form).forEach(function(x,k){v[k]=x;});if(v.company)return;
         var b=form.querySelector('[type=submit]');b.disabled=true;st.className='form-status';st.textContent='Sending…';
-        var when=v.date||(e.end?day(e.start)+' to '+day(e.end):day(e.start)+(e.time?', '+hm(e.time):''));
-        fetch('/api/contact-us',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({firstname:v.firstname,email:v.email,page:location.pathname,
-          message:'EVENT SIGN-UP\nEvent: '+a.name+'\nDate: '+when+'\nPeople: '+v.people+(v.bike?'\nBike: '+v.bike:'')+'\nPrice shown: '+a.price})})
-        .then(function(r){if(!r.ok)throw 0;form.innerHTML='<p class="form-status ok" role="status" tabindex="-1">You are on the list for '+esc(a.name)+', '+esc(when)+'. We will email you with the next steps.</p>';form.firstChild.focus();
-          if(window.va)window.va('event',{name:'event-signup'});})
+        fetch('/api/newsletter',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:v.email,consent:v.consent,source:'Calendar: '+a.name,page:location.pathname})})
+        .then(function(r){if(!r.ok)throw 0;form.innerHTML='<p class="form-status ok" role="status" tabindex="-1">You are in. Watch your inbox for on-sale news.</p>';form.firstChild.focus();
+          if(window.va)window.va('event',{name:'newsletter'});})
         .catch(function(){b.disabled=false;st.classList.add('err');st.innerHTML='Sorry, that did not go through. Email us at <a href="mailto:team@restlessreckless.com">team@restlessreckless.com</a>.';});});
       dlg.showModal();}
     root.addEventListener('change',function(ev){var k=ev.target.getAttribute('data-f');if(k){f[k]=ev.target.value;render();}});

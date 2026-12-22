@@ -12,7 +12,7 @@
     "Ski & snowboard"
    ],
    "region": "Whistler",
-   "price": "$5,000 USD",
+   "price": "$3,900 USD",
    "level": "All levels",
    "spots": 20,
    "onSale": "2027-05-01"
@@ -28,7 +28,7 @@
     "Ski & snowboard"
    ],
    "region": "Japan",
-   "price": "$4,500 USD",
+   "price": "$3,900 USD",
    "spots": 20,
    "onSale": "2027-07"
   },
@@ -85,7 +85,7 @@
     "Yoga"
    ],
    "region": "Vancouver Island",
-   "price": "$3,500 USD",
+   "price": "$2,500 USD",
    "spots": 20,
    "onSale": "2027-04-01"
   },
@@ -101,7 +101,7 @@
     "Yoga"
    ],
    "region": "Sri Lanka",
-   "price": "$2,800 USD",
+   "price": "$2,400 USD",
    "spots": 20,
    "onSale": "2027-07-01"
   },
@@ -132,7 +132,7 @@
     "Bike"
    ],
    "region": "Vancouver",
-   "price": "$20 CAD",
+   "price": "$30 CAD",
    "level": "Moderate · about 55 km",
    "spots": 20,
    "rental": true,
@@ -149,7 +149,7 @@
     "Bike"
    ],
    "region": "Vancouver Island",
-   "price": "$80 CAD",
+   "price": "$125 CAD",
    "extra": "Plus ferry, about $44 return from Tsawwassen. You buy your own.",
    "level": "Hard · about 170 km",
    "spots": 20,
@@ -200,7 +200,7 @@
     "Bike"
    ],
    "region": "Vancouver",
-   "price": "$60 CAD",
+   "price": "$85 CAD",
    "extra": "Plus ferry, about $13 return. You buy your own.",
    "level": "Moderate to hard · about 55 km",
    "spots": 20,

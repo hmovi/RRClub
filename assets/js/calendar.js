@@ -4,7 +4,7 @@
    Events may carry time/endTime (HH:MM, Vancouver time). Activities with a "series" label (weekly rides) show as one line in lists unless data-series="expand". */
 (function(){
   'use strict';
-  var DATA_URL='/assets/data/events.json?v=3', BASE='https://www.restlessreckless.com';
+  var DATA_URL='/assets/data/events.json?v=4', BASE='https://www.restlessreckless.com';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var DOW=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
   var CAT={ski:'Ski & snowboard',surf:'Surf & bike',daily:'Daily adventures',custom:'Private trips'};

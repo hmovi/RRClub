@@ -193,8 +193,8 @@ a.chip:hover{background:rgba(255,255,255,.28)}
 .day{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.7rem;counter-reset:d}
 .day li{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:1.3rem 1.1rem 1.2rem;min-height:190px;display:flex;flex-direction:column;transition:background .3s,transform .3s var(--ease)}
 .day li:hover{background:var(--mist);transform:translateY(-5px)}
-.day .ic{font-size:1.8rem;line-height:1;margin-bottom:auto}
-.day b{display:block;margin-top:1.2rem;font-size:1.08rem;line-height:1.2}
+.day .ic{font-size:1.8rem;line-height:1;margin-bottom:1rem}
+.day b{display:block;font-size:1.08rem;line-height:1.2}
 .day small{display:block;color:rgba(31,31,31,.62);font-size:.88rem;margin-top:.25rem}
 .repeat{display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-weight:700;font-size:clamp(1.6rem,5.6vw,4.8rem);letter-spacing:-.045em;line-height:.95;text-transform:uppercase}
 .repeat span{transition:color .3s}
@@ -1073,10 +1073,8 @@ body.home .section:not(.bg-snow):not(.bg-ink):not(.hero) + .section-tight{paddin
 .ev-dlg h3{font-size:1.7rem;line-height:1.1;padding-right:3rem}
 .ev-dlg .ev-sum{margin:.5rem 0 1.2rem;color:rgba(31,31,31,.72);font-size:1rem}
 .ev-x{position:absolute;top:1rem;right:1rem;width:2.6rem;height:2.6rem;border-radius:50%;border:1px solid var(--line);background:var(--paper);font:inherit;font-size:1.4rem;line-height:1;cursor:pointer;color:var(--ink)}
-.ev-two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.ev-fine{font-size:.88rem;color:rgba(31,31,31,.7)}
 @media (max-width:1100px){.ev-track{grid-auto-columns:calc((100% - 14px)/2)}.ev-filters{grid-template-columns:1fr 1fr}.ev-reset{justify-self:start}}
-@media (max-width:600px){.ev-track{grid-auto-columns:86%}.ev-filters{padding:1rem;gap:.7rem}.ev-two{grid-template-columns:1fr}}
+@media (max-width:600px){.ev-track{grid-auto-columns:86%}.ev-filters{padding:1rem;gap:.7rem}}
 /* Strava */
 .strava-links{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:1.1rem}
 .strava-links span{width:100%;font-size:.9rem;opacity:.75}
@@ -1087,3 +1085,20 @@ body.home .section:not(.bg-snow):not(.bg-ink):not(.hero) + .section-tight{paddin
 .strava-band .strava-links{margin:0}.strava-band .strava-links a{font-size:1rem;background:var(--paper);border-color:var(--line);padding:.8em 1.2em}
 .strava-band .strava-links a:hover{background:#fc4c02}
 @media(min-width:900px){.where-grid.where-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* What to expect */
+.day.day-5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.day-5 b{font-size:1.2rem}.day-5 small{font-size:.95rem;line-height:1.4}
+.facts.facts-plain{grid-template-columns:1fr 1fr}
+.facts-plain .fact:nth-child(n){background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.facts-plain .fact b{font-size:1.4rem}
+.wte-table td:nth-child(5){white-space:nowrap}
+.wte-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.4rem,4vw,3rem)}
+.wte-cols h3{font-size:1.5rem;margin-bottom:.8rem}
+.wte-faq{border-top:1px solid var(--line);max-width:52rem}
+.wte-faq details{border-bottom:1px solid var(--line)}
+.wte-faq summary{cursor:pointer;font-weight:600;font-size:1.15rem;padding:1.1rem 0}
+.wte-faq p{padding:0 0 1.2rem;color:rgba(31,31,31,.75);max-width:44rem}
+.strava-band{padding:1.4rem clamp(1.2rem,3vw,2rem)}.strava-band h3{font-size:1.5rem}
+@media (max-width:1000px){.day.day-5{grid-template-columns:1fr 1fr}}
+@media (max-width:720px){.day.day-5{grid-template-columns:1fr}.day.day-5 li{min-height:0}.wte-cols{grid-template-columns:1fr}}
+@media (max-width:640px){.wte-table th:nth-child(4),.wte-table td:nth-child(4){display:none}}

@@ -37,5 +37,5 @@ Redirects for removed pages live in `vercel.json`.
 - Activities with a `series` label (the weekly rides) show as one line in calendar lists. Add `data-series="expand"` to a calendar to list every date.
 - On-sale dates are not calendar events. Set `onSale` (YYYY-MM-DD or YYYY-MM) on the activity: it shows on the event card only.
 - The list beside the calendar scrolls inside a box the height of the calendar.
-- Event cards on `/calendar` (`assets/js/events.js`) read `kind`, `sports`, `region`, `price`, `extra`, `level`, `spots`, `rental` and `onSale` from each activity. Sign-ups go through `/api/contact-us` to HubSpot.
+- Event cards on `/calendar` (`assets/js/events.js`) read `kind`, `sports`, `region`, `price`, `extra`, `level`, `spots`, `rental` and `onSale` from each activity. The button opens a newsletter sign-up (`/api/newsletter`), with the event name in `source`.
 - `/daily-adventures/london` was removed and redirects to `/daily-adventures` (see `vercel.json`).
