@@ -1102,3 +1102,31 @@ body.home .section:not(.bg-snow):not(.bg-ink):not(.hero) + .section-tight{paddin
 @media (max-width:1000px){.day.day-5{grid-template-columns:1fr 1fr}}
 @media (max-width:720px){.day.day-5{grid-template-columns:1fr}.day.day-5 li{min-height:0}.wte-cols{grid-template-columns:1fr}}
 @media (max-width:640px){.wte-table th:nth-child(4),.wte-table td:nth-child(4){display:none}}
+
+/* ---------- Day-by-day itinerary (trip pages) ---------- */
+#itinerary,#before-you-book{scroll-margin-top:5rem}
+.itin{border-top:1px solid var(--line)}
+.itin details{border-bottom:1px solid var(--line)}
+.itin summary{display:grid;grid-template-columns:8.5rem minmax(0,1fr) 1.5rem;gap:1.2rem;align-items:center;padding:1.15rem 0;cursor:pointer;list-style:none}
+.itin summary::-webkit-details-marker{display:none}
+.itin summary::after{content:"+";font-size:1.6rem;line-height:1;text-align:center;color:var(--sand-deep)}
+.itin details[open] summary::after{content:"\2212"}
+.itin summary b,.itin summary small{display:block}
+.itin-day b{font-size:1rem;color:var(--sand-deep)}
+.itin-day small{font-size:.92rem;color:rgba(31,31,31,.72)}
+.itin-t b{font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.2;letter-spacing:-.01em}
+.itin-t small{font-size:1rem;margin-top:.2rem;color:rgba(31,31,31,.72)}
+.itin-body{padding:.2rem 2.7rem 1.6rem 9.7rem;max-width:62rem}
+.itin-body dl{display:grid;gap:.7rem}
+.itin-body dl div{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem}
+.itin-body dt{font-weight:600}
+.itin-body dd{margin:0;color:rgba(31,31,31,.8)}
+.itin-meta{display:inline-block;margin-top:1.1rem;padding:.35em .9em;border-radius:999px;background:var(--mist);font-size:.9rem;font-weight:600}
+@media(max-width:720px){
+  .itin summary{grid-template-columns:minmax(0,1fr) 1.5rem;gap:.25rem 1rem}
+  .itin-day{grid-column:1;display:flex;gap:.6rem;align-items:baseline}
+  .itin-t{grid-column:1}
+  .itin summary::after{grid-column:2;grid-row:1/3}
+  .itin-body{padding:0 0 1.4rem}
+  .itin-body dl div{grid-template-columns:1fr;gap:.1rem}
+}
