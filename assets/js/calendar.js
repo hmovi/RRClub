@@ -76,7 +76,7 @@
       }
       return '<div class="rrc-bar"><button type="button" class="rrc-nav" data-go="-1" aria-label="Previous month">‹</button><h3 class="rrc-month" aria-live="polite">'+MONTHS[m]+' '+y+'</h3><button type="button" class="rrc-nav" data-go="1" aria-label="Next month">›</button></div>'+
         (monthNotes.length?'<p class="rrc-note">'+monthNotes.map(function(e){return esc(e.title)+' (exact date TBC)';}).join(' · ')+'</p>':'')+
-        '<div class="rrc-grid" role="grid"><div class="rrc-dow" role="row">'+DOW.map(function(x){return '<span role="columnheader">'+x+'</span>';}).join('')+'</div><div class="rrc-days">'+cells+'</div></div>';
+        '<div class="rrc-grid"><div class="rrc-dow">'+DOW.map(function(x){return '<span>'+x+'</span>';}).join('')+'</div><div class="rrc-days">'+cells+'</div></div>';
     }
     function subscribe(){return '<div class="rrc-sub"><span>Sync '+(single?'this trip':'all our activities')+' to your calendar:</span>'+
       '<a href="'+gcal+'" target="_blank" rel="noopener">Google Calendar</a><a href="'+webcal+'">Apple / Outlook</a><a href="'+feed+'" download>Download .ics</a></div>';}
